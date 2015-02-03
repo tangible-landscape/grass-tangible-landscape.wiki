@@ -5,9 +5,12 @@ Setup.
 
 ## What are the rules for depth? Z exaggeration is significant and there should be a formula to determine best scales.
 
+## What is the sensitivity of Kinect at a given height above sand? The ability to discern change in Z or markers (count pins, height of block).
+
 ## What are rules for volume and weight? Maximum sandbox size and depth, multiplied by density of polymer sand, should give us a weight that the table must support. This is important if the unit is to be transportable.
 
 # What are the rules for scaling?
+
 
 ## Proposed Rule 1. The minimum x,y interaction at the sand is 1.0 cm X 1.0 cm. This means model scale must be a convenient function of 1 cm2.
 
