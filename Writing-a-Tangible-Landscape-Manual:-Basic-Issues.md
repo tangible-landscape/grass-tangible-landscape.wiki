@@ -1,4 +1,12 @@
-Setup.
+## Explanation of Kinect Fusion reconstruction volume settings
+There are two important settings:
+* Voxel per meter: the higher the better, we use 640 or 512. The reconstructed mesh vertices have spacing 1000 / 640 = 1.6 mm or 1000 / 512 = 2 mm. That does not mean that the precision is 2 mm. The precision is of the Kinect Fusion is unclear.
+* Volume voxel resolution: the name is misleading, this decides how large the scan can be. For example for 640 voxels per meter and 640 x 640 resolution the scan will be 1 m x 1 m. For 512 voxels per meter and 640 x 512 resolution, the scan will be 1.25 m x 1 m.
+
+
+
+
+
 # What are the rules for the sandbox?
 
 ## What is the maximum size of a sandbox?
@@ -32,4 +40,3 @@ The minimum z scaling is vertical exaggeration X z scale X 5.0 mm.
 Sand interaction 1.0 cm. (Note: if cell size was 10 ha to fit more onto the table, a 10 ha intervention would always be square. If cells are 1 ha, a 10 ha intervention could be a chain of 10 cells). Raise projector/kinect until 1 cell = 1 cm2.
 ### Maximum width 140 cm.
 Thus, maximum viewable extent would be 100m X 140 = 1,400 m or 1.4 km. Thus, max height is 1.2 km. This assumes the projector can be raised to get to 1 cell = 1 cm2.
-
