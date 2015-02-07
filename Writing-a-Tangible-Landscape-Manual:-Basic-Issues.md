@@ -3,7 +3,10 @@ There are two important settings:
 * Voxel per meter: the higher the better, we use 640 or 512. The reconstructed mesh vertices have spacing 1000 / 640 = 1.6 mm or 1000 / 512 = 2 mm. That does not mean that the precision is 2 mm. The precision is of the Kinect Fusion is unclear.
 * Volume voxel resolution: the name is misleading, this decides how large the scan can be. For example for 640 voxels per meter and 640 x 640 resolution the scan will be 1 m x 1 m. For 512 voxels per meter and 640 x 512 resolution, the scan will be 1.25 m x 1 m.
 
+####Kinect v2 field of view
+70 x 60 degrees which means that to scan 1 m horizontally we get the minimum Kinect height as 
 
+    tan(55 degrees * pi / 180) * 0.5 m = 0.71 m
 
 
 
