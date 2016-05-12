@@ -11,3 +11,17 @@ This is a coastal game description with focus on BHIC. Note that if you already 
 1. In Analysis tab, select coastal_game.py file - `Tangible > TL_analysis > coastal_game.gxw`.
 1. In Flooding tab, press Reset, then press Breach, and then uncheck and check any layers in the Layer Manager you want to refresh (the text layer and breach layer usually need refreshing).
 1. Press Run to run the flooding.
+
+
+## Dimensions of the setup
+
+These are the sweet spots to place individual components. It is enough to set the setup approximately. The values are approximate (usually +- 5cm). 
+
+### Test setup in lab at NCSU
+
+| distance  | cm | measured |
+| --------- | --- | ------- |
+| table-projector |   | vertically |
+| stand-projector |  | horizontally |
+| table-scanner |   | vertically |
+| stand-scanner |   | horizontally |
