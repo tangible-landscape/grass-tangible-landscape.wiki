@@ -1,0 +1,13 @@
+This is a coastal game description with focus on BHIC. Note that if you already did the software settings, some of the values will be already set.
+
+1. Turn on projector and computer.
+1. Run GRASS GIS (top green-white icon at the top of the side menu bar).
+1. Select `BH_Island` as location and `coastal_game` as mapset.
+1. Use menu (`File > Workspace > Open`) or `Ctrl+O` to open a workspace.
+1. Open `Tangible > TL_analysis > coastal_game.gxw`
+1. *Optional (depending on workspace settings):* Right click anywhere on map (in Map Display window) and select `Hide toolbar` and again `Hide statusbar`.
+1. Move and scale Map Display window to match the model if needed (in theory, the workspace (the `.gxw` file) should have the position in it already).
+1. In the Layer Manager window, go to Console tab and type `g.gui.tangible` to the white empty area. Press Enter.
+1. In Analysis tab, select coastal_game.py file - `Tangible > TL_analysis > coastal_game.gxw`.
+1. In Flooding tab, press Reset, then press Breach, and then uncheck and check any layers in the Layer Manager you want to refresh (the text layer and breach layer usually need refreshing).
+1. Press Run to run the flooding.
