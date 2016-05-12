@@ -17,3 +17,5 @@ Terminal=true
 Type=Application
 Categories=GIS;Application;
 ```
+
+Now this is another application in Dash. Use drag and drop to move it to Launcher.
