@@ -8,7 +8,7 @@
 
 ## Sensor
 
-<center>
+<div style="text-align:center">
 ![Plate with extra hole](img/plate_with_hole.jpg "Plate with an extra hole in it")
 ![Scanner and plate holes](img/scanner_plate_holes.jpg "Scanner and a plate with holes")
 ![Arm with a sensor](img/arm_with_sensor.jpg "Arm with a sensor mounted")
@@ -16,7 +16,7 @@
 ![Connecting a projector with a plate](img/connecting_projector_and_plate.jpg "Attaching the projector to the plate")
 ![Positioning a sensor](img/positioning_sensor.jpg "Positioning the sensor above the model")
 ![Leveling a sensor](img/leveling_sensor.jpg "Leveling the sensor")
-</center>
+</div>
 
 ## Projector
 
