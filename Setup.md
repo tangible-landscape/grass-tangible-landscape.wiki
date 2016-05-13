@@ -1,13 +1,14 @@
 ## Stand and arms
 
 ![Attaching arm](img/attaching_arm.jpg "Attaching the arm on the stand")
-![Attaching grip](img/attaching_head.jpg "Attaching the grip to the stand")
+![Attaching grip](img/attaching_grip.jpg "Attaching the grip to the stand")
 ![Stands with legs aligned](img/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
 ![Arm end with a cover](img/arm_end_cover.jpg "Covered ends of the arms")
 
 
 ## Sensor
 
+<center>
 ![Plate with extra hole](img/plate_with_hole.jpg "Plate with an extra hole in it")
 ![Scanner and plate holes](img/scanner_plate_holes.jpg "Scanner and a plate with holes")
 ![Arm with a sensor](img/arm_with_sensor.jpg "Arm with a sensor mounted")
@@ -15,6 +16,7 @@
 ![Connecting a projector with a plate](img/connecting_projector_and_plate.jpg "Attaching the projector to the plate")
 ![Positioning a sensor](img/positioning_sensor.jpg "Positioning the sensor above the model")
 ![Leveling a sensor](img/leveling_sensor.jpg "Leveling the sensor")
+</center>
 
 ## Projector
 
