@@ -1,3 +1,5 @@
+## Dash using command line
+
 Execute this in terminal (you will be prompted for administrator password):
 
 ```
@@ -17,5 +19,12 @@ Terminal=true
 Type=Application
 Categories=GIS;Application;
 ```
+Now this is another application in Dash.
 
-Now this is another application in Dash. Use drag and drop to move it to Launcher.
+## Launcher
+
+Follow the steps for adding application to the Dash. Once it is in the Dash, use drag and drop to put it to Launcher.
+
+## Desktop
+
+To add the icon to the Desktop, copy the `.desktop` file to the `~/Desktop` directory. You can also create the file right at the Desktop using right click and `New document > Empty document`. To be able to use the file as a icon, right click on the file, select `Properties`, go to `Permissions` tab and check `Allow executing file as program`.
