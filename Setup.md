@@ -1,28 +1,27 @@
 ## Stand and arms
 
-![mounting arm](img/mounting_arm.jpg "mounting arm")
-![mounting head](img/mounting_head.jpg "mounting head")
-
-![stands and legs](img/stands_and_legs.jpg "stands and legs")
-![arm end cover](img/arm_end_cover.jpg "arm end cover")
+![Attaching arm](img/attaching_arm.jpg "Attaching the arm on the stand")
+![Attaching grip](img/attaching_head.jpg "Attaching the grip to the stand")
+![Stands with legs aligned](img/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
+![Arm end with a cover](img/arm_end_cover.jpg "Covered ends of the arms")
 
 
 ## Sensor
 
-![plate with hole](img/plate_with_hole.jpg "plate with hole")
-![scanner plate holes](img/scanner_plate_holes.jpg "scanner plate holes")
+![Plate with extra hole](img/plate_with_hole.jpg "Plate with an extra hole in it")
+![Scanner and plate holes](img/scanner_plate_holes.jpg "Scanner and a plate with holes")
 ![Arm with a sensor](img/arm_with_sensor.jpg "Arm with a sensor mounted")
-![cables on arm](img/cables_on_arm.jpg "cables on arm")
-![connecting projector and plate](img/connecting_projector_and_plate.jpg "connecting projector and plate")
-![positioning sensor](img/positioning_sensor.jpg "positioning sensor")
-![leveling sensor](img/leveling_sensor.jpg "leveling sensor")
+![Cables on an arm](img/cables_on_arm.jpg "Leading cables on the arm")
+![Connecting a projector with a plate](img/connecting_projector_and_plate.jpg "Attaching the projector to the plate")
+![Positioning a sensor](img/positioning_sensor.jpg "Positioning the sensor above the model")
+![Leveling a sensor](img/leveling_sensor.jpg "Leveling the sensor")
 
 ## Projector
 
-![projector with hole](img/projector_with_hole.jpg "projector with hole")
-![projector with cables](img/projector_with_cables.jpg "projector with cables")
-![tilted projetor](img/tilted_projetor.jpg "tilted projetor")
-![positioning projector](img/positioning_projector.jpg "positioning projector")
+![Projector with hole](img/projector_with_hole.jpg "Projector with hole")
+![Projector with cables](img/projector_with_cables.jpg "Projector with power cable and right angle adapter for HDMI cable")
+![Tilted projector](img/tilted_projector.jpg "Projector tilted back to project on the model but not creating shade from the sensor")
+![Positioning projector](img/positioning_projector.jpg "Positioning the projector high enough to project on the model")
 
 ## Complete setup
 
