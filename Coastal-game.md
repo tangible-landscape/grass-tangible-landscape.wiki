@@ -15,13 +15,20 @@ This is a coastal game description with focus on BHIC. Note that if you already 
 
 ## Dimensions of the setup
 
-These are the sweet spots to place individual components. It is enough to set the setup approximately. The values are approximate (usually +- 5cm). 
+These are the sweet spots to place individual components. It is enough to set the setup approximately. The values to which you need to get with your own setup are approximate, usually +- 5cm.
 
 ### Test setup in lab at NCSU
 
 | distance  | cm | measured |
 | --------- | --- | ------- |
-| table-projector |   | vertically |
-| stand-projector |  | horizontally |
-| table-scanner |   | vertically |
-| stand-scanner |   | horizontally |
+| table-projector |  152 | vertically |
+| stand-projector | 57 | horizontally |
+| table-scanner | 80 | vertically |
+| stand-scanner | 36 | horizontally |
+| stand-table | 16 | horizontally |
+| stand-model close edge | 15.5 | horizontally |
+| stand-model far edge | 68.5 | horizontally |
+| table | 60.5 | horizontally |
+| model | 43 | horizontally |
+| table height | 73 | vertically |
+| whole setup height | 227 | vertically |
