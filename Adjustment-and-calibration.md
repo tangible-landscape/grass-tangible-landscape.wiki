@@ -26,7 +26,7 @@ This will help you to see how far you are scanning and how much you want to trim
 Do not trim too much to be sure you include the whole model.
 At the end, set the vertical limits back to the original values.
 
-![Computer desktop projected on the model](img/parts/desktop.jpg "Second computer desktop projected on the model")
+![Computer desktop projected on the model](img/calib/desktop.jpg "Second computer desktop projected on the model")
 ![Scanning items outside model](img/calib/scanning_outside_model.jpg "Scanning laptop and stand leg outside of the model")
 
 | Field | Value | When to change |
