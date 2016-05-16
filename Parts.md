@@ -1,11 +1,13 @@
-This page assumes one interactive setup.
+This page assumes one interactive setup. The items are an example
+setup. Replace, add, or remove any parts as you feel appropriate.
 
 ## Stand
 
+* 2x Avenger 40-Inch C-Stand with Grip Kit (2x $200)
+* 2x Avenger F800 3-Inch Baby Wall Plate (2x $10)
+
 ![complete stand](img/parts/complete_stand.jpg "Completely assembled stand")
 ![stand arm](img/parts/stand_arm.jpg "Stand and a long arm")
-
-### Stand itself
 
 ### Arm
 
@@ -22,14 +24,23 @@ This page assumes one interactive setup.
 
 ## Projector
 
+* Optoma ML750 WXGA 700 DLP LED ($500)
+
 ![Projector](img/parts/projector.jpg "Projector")
 ![Projector remote](img/parts/projector_remote.jpg "Projector remote")
 
 ## Scanner
 
+* Xbox One Kinect ($100)
+* Kinect Adapter for Windows ($50)
+ * for connecting the device to a computer using USB
+
 ![Kinect scanner](img/parts/kinect.jpg "Kinect scanner with all cables for connecting to power and to the computer")
 
 ## Computer
+
+* System 76 Oryx Pro ($1500)
+* Wireless mouse
 
 ![System76 laptop](img/parts/system76_1.jpg "System76 Oryx laptop back")
 ![System76 laptop](img/parts/system76_2.jpg "System76 Oryx laptop front")
@@ -40,6 +51,11 @@ This page assumes one interactive setup.
 
 Here are cables which usually don't come with individual devices
 
+* HDMI cable ($10)
+ * for the projector
+* Extension cord ($10)
+ * projector power cable itself is usually not enough
+
 ![HDMI](img/parts/hdmi.jpg "HDMI cable")
 ![Right angle HDMI](img/parts/right_angle_hdmi.jpg "Right angle HDMI adapter")
 ![Extension cord](img/parts/extension_cord.jpg "Power extension cord")
@@ -48,14 +64,23 @@ Here are cables which usually don't come with individual devices
 
 ### Sand
 
+* Waba Fun Kinetic Sand 11 Lbs ($50)
+
 ![Kinetic sand](img/parts/kinetic_sand_box.jpg "Box of Kinetic sand")
 
 ## Tools for sand modeling and interaction
+
+* Modeling tools
+* Wooden cuboid pieces
+* Box(es) for tools, cubes, buildings, etc.
 
 ![Tools](img/parts/tools.jpg "Tools for modeling sand")
 ![Box with cubes](img/parts/box_with_cubes.jpg "Wooden cubes in a box")
 
 ## Tools for building the setup
+
+* Mini level ($5)
+* Screw driver
 
 ![Level](img/parts/level.jpg "Mini level")
 ![Screw driver](img/parts/screw_driver.jpg "Screw driver")
