@@ -1,1 +1,1 @@
-[website]([http://tangible-landscape.github.io) - [issues](https://github.com/ncsu-osgeorel/grass-tangible-landscape/issues) - _[wiki](https://github.com/ncsu-osgeorel/grass-tangible-landscape/wiki)_ - [Open Science Framework](https://osf.io/w8nr6)
+[website](http://tangible-landscape.github.io) - [issues](https://github.com/ncsu-osgeorel/grass-tangible-landscape/issues) - _[wiki](https://github.com/ncsu-osgeorel/grass-tangible-landscape/wiki)_ - [Open Science Framework](https://osf.io/w8nr6)
