@@ -11,7 +11,7 @@
 
 ## Position of projector and scanner
 
-![Aligned stands](img/parts/aligned_stands.jpg "Aligned stands")
+![Aligned stands](img/calib/aligned_stands.jpg "Aligned stands")
 ![Stands with legs aligned](img/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
 
 ## Setting values in Tangible Landscape dialog
