@@ -54,3 +54,8 @@ Here are cables which usually don't come with individual devices
 
 ![Tools](img/parts/tools.jpg "Tools for modeling sand")
 ![Box with cubes](img/parts/box_with_cubes.jpg "Wooden cubes in a box")
+
+## Tools for building the setup
+
+![Level](img/parts/level.jpg "Mini level")
+![Screw driver](img/parts/screw_driver.jpg "Screw driver")
