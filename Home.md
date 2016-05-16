@@ -7,6 +7,10 @@ Steps to build your own Tangible Landscape system:
 * [[Setup]]
 * [[Adjustment and calibration]]
 
+User guide:
+* [[Using the system]]
+* [[Troubleshooting]]
+
 Notes for specific setups:
 * [[Coastal game]]
 
