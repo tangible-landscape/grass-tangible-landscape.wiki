@@ -1,5 +1,14 @@
+See list of deployed setups at our [[Community]] page and add our own.
+
 Steps to build your own Tangible Landscape system:
 * [[Parts]]
 * [Software installation instructions](https://github.com/ncsu-osgeorel/grass-tangible-landscape) (in the README file)
+ * [[Adding icon for specific setup to Dash, Launcher or Desktop]]
 * [[Setup]]
 * [[Adjustment and calibration]]
+
+Notes for specific setups:
+* [[Coastal game]]
+
+Historical pages:
+* [[Technical notes]]
