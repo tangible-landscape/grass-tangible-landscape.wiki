@@ -1,5 +1,5 @@
 This page discusses how to setup a common Tangible Landscape system.
-Note that although the guide is written in a liner way to be easily
+Note that although the guide is written in a linear way to be easily
 understandable, you may need to iterate some steps to achieve the
 desired settings.
 
