@@ -30,6 +30,8 @@ Tools:
 ## Stand and arms
 
 * Spread legs for the stand and put the stand into the legs if they are separate pieces.
+ * Note that in case of the Avenger C-Stands, the legs must click into the right position
+   (see a photo below).
 * Attach the independent grip to the stand so that the the grip part stays free.
 * Put the arm into the grip (use the bigger hole in the grip which the arm fits into).
 
@@ -47,6 +49,7 @@ or damage. This is more important when the stands are placed in the way
 that people go around them or when the stands are placed close to a wall
 or a window.
 
+![Legs loose and clicked in](img/parts/click_legs.jpg "Avanger stand legs loose and clicked into the position")
 ![Attaching grip](img/attaching_grip.jpg "Attaching the grip to the stand")
 ![Attaching arm](img/attaching_arm.jpg "Attaching the arm on the stand")
 ![Stands with legs aligned](img/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
@@ -85,10 +88,15 @@ with the sensor later on to aligned its scanning plane with a tilted model.
   screw hole in the scanner.
 * Attach the plate to the grip fixed at the end of an arm.
 * Slightly tilt the projector to project back in the direction of the stand.
+ * You will need to correct projector keystone settings to counter this tilt.
 * Extend the arm far from the stand so that it is somewhere above the half
   of the model further from the stands.
 * Move the projector high enough to project over the whole model and also
   some space around (to be able to move windows around).
+* Some projector have different modes, see what mode is appropriate for you.
+ * For example some Epson projectors have eco mode which is silent and
+   consumes less energy but gives a worse image which might be OK in a
+   darker room or if the projector is close enough to the model.
 
 One screw is enough for small projectors (which usually have one screw hole).
 Washers may be needed depending on the screw size, size of the hole in the plate
@@ -102,11 +110,35 @@ The purpose of the projector tilt and position is that the sensor doesn't shadow
 part of the model. At the same time, the sensor should be close enough to the
 center of the model to get a similar quality of the scan across the whole model.
 
+The projector, sensor, table, and the model should be all aligned.
+
 ![Projector with hole](img/projector_with_hole.jpg "Projector with hole")
 ![Connecting a projector with a plate](img/connecting_projector_and_plate.jpg "Attaching the projector to the plate")
 ![Projector with cables](img/projector_with_cables.jpg "Projector with power cable and right angle adapter for HDMI cable")
 ![Tilted projector](img/tilted_projector.jpg "Projector tilted back to project on the model but not creating shade from the sensor")
 ![Positioning projector](img/positioning_projector.jpg "Positioning the projector high enough to project on the model")
+
+## Setting the computer
+
+* Set rotation and position of the displays to match your physical setup.
+ * In Ubuntu, go to Dash (Ubuntu logo in upper left corner) and type
+   `Displays`. You will probably need to change the rotation of the projector
+   display to `180 Degrees`.
+* Turn off sticky edges or any similar settings which changes size of the
+  windows automatically when they are moved to edge of the screen.
+ * In Ubuntu, go again to `Displays` and set *Sticky edges* to `OFF`.
+* Turn off the system side bars or menu bars or make them hide.
+ * In case your projector is small and model large, you definitively want
+   to do this to get more space to manipulate with the *Map Display* window.
+ * This is also good just to get a cleaner space visually around the model.
+ * In Ubuntu, go again to `Displays` and set *Launcher placement* to the
+   computer primary display only.
+* Set desktop background to something non-distracting.
+ * In Ubuntu, go to `Apperance` (type `Appearance` in Dash or go through
+   *System Settings*) and in look set background, for example, to black color.
+* On Ubuntu, it might be good change the default theme *Ambiance* to
+  *Radiance* since it has light window title bars which are more visible
+  than the dark ones.
 
 ## Complete setup
 
