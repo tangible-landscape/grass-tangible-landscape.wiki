@@ -63,7 +63,7 @@ Assuming that the computer was turned off (not suspended).
 * The dark terminal window will show messages about Kinect (scanner) device
   connected and working.
 * Show the raster layer called `scan` to see what is scanned.
-* In the *Analysis* tab, check that there is file a Python file (`.py`)
+* In the *Analysis* tab, check that there is a Python file (`.py`)
   which you want to use to run your analysis.
 
 ## Turning off the system
