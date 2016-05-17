@@ -6,6 +6,7 @@ Steps to build your own Tangible Landscape system:
  * [[Adding icon for specific setup to Dash, Launcher or Desktop]]
 * [[Setup]]
 * [[Adjustment and calibration]]
+* [[Model making]]
 
 User guide:
 * [[Using the system]]
