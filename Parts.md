@@ -5,21 +5,23 @@ setup. Replace, add, or remove any parts as you feel appropriate.
 
 * 2x Avenger 40-Inch C-Stand with Grip Kit (2x $200)
 * 2x Avenger F800 3-Inch Baby Wall Plate (2x $10)
+* 2x 1/4" diameter screw
+  * 1/4" flat washers
 
-![complete stand](img/parts/complete_stand.jpg "Completely assembled stand")
-![stand arm](img/parts/stand_arm.jpg "Stand and a long arm")
+![Complete stand](img/parts/complete_stand.jpg "Completely assembled stand")
+![Stand arm](img/parts/stand_arm.jpg "Stand and a long arm")
 
 ### Arm
 
-![rubber end](img/parts/rubber_end.jpg "Rubber cap for the arm")
+![Rubber end](img/parts/rubber_end.jpg "Rubber cap for the arm")
 
 ### Grip
 
-![arm grip plate](img/parts/arm_grip_plate.jpg "Arm with grip, grip and baby plate")
+![Arm grip plate](img/parts/arm_grip_plate.jpg "Arm with grip, grip and baby plate")
 
 ### Baby plate
 
-![baby plate](img/parts/plate.jpg "Baby plate with additional hole in the middle")
+![Baby plate](img/parts/plate.jpg "Baby plate with additional hole in the middle")
 ![Screw](img/parts/screw.jpg "Screw for attaching projector or scanner to the baby plate")
 
 ## Projector
