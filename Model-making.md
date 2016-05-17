@@ -18,7 +18,7 @@ Sculpt a polymer-enriched sand model using Tangible Landscape with the differenc
 
 [![Difference Analytic](img/video/tl_difference.gif)](https://www.youtube.com/watch?v=GmOqo4FCehM)
 
-### Difference analysis
+#### Difference analysis
 This implementation vertically rescales and translates the scanned raster to match the original elevation raster using the module r.regression.line.
 
 ```python
