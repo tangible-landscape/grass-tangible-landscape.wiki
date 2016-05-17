@@ -65,11 +65,11 @@ or a window.
 
 ![](img/setup/tl_setup_customization_1.jpg "Parts and tools for customization")
 ![](img/setup/tl_setup_customization_2.jpg "Drilling an additional hole in the plate")
-![](img/setup/tl_setup_customization_1.jpg "The additional hole drilled in the plate")
+![](img/setup/tl_setup_customization_3.jpg "The additional hole drilled in the plate")
 
 ### Customizing the arms
 
-* If the arm is too long, use a saw to cut off the unneeded length. 
+* If the arm is too long, use a saw to cut off the unneeded length.
 * Use a grinder to chamfer the cut edge and remove metal burrs caused by sawing.
 * Put a rubber cover over the cut end of the arm.
 
