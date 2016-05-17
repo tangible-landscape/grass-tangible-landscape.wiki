@@ -1,5 +1,29 @@
 ## Starting the system for the first time
 
+* Start the projector (likely, you will need to use the power button on
+  the remote control because the projector might be too high).
+* Start the computer.
+* Start GRASS GIS.
+ * The icon is green and white.
+* Select appropriate GRASS Database directory, Location and Mapset in the dialog.
+ * This should be data you already prepared ahead.
+* Press `Start GRASS session`.
+* Go to *Console* in *Layer Manager*, type `g.gui.tangible` and press `Enter`.
+ * If you already did that before, press just arrow up in the *Console*
+   which will show the previous command - it should be `g.gui.tangible`;
+   press `Enter`.
+* Do the [[Adjustment and calibration]] if you haven't done that yet.
+  If you did that already, the values in the *Scanning* tab are the ones
+  previously entered.
+* Press `Scan` once to make sure it works and to get a fresh scan.
+* The dark terminal window will show messages about Kinect (scanner) device
+  connected and working.
+* Show the raster layer called `scan` to see what is scanned.
+* In the *Analysis* tab, check that there is file a Python file (`.py`)
+  which you want to use to run your analysis.
+* Add the desired raster and vector map layers to the *Map Display*
+  using toolbar buttons in the *Layer Manager* (alternatively use main menu
+  `File > Map display > Add raster` or `Add vector`).
 * You can show and hide individual layers using checking and unchecking
   the checkbox on the left from layer name.
 * Order of the layers influences which are at the top and thus visible.
@@ -10,11 +34,11 @@
 
 ## Start the system
 
-Assuming that the computer was turned off.
+Assuming that the computer was turned off (not suspended).
 
-* Start the computer.
 * Start the projector (likely, you will need to use the power button on
   the remote control because the projector is too high).
+* Start the computer.
 * Start GRASS GIS.
  * The icon is green and white.
 * Select appropriate Location and Mapset in the dialog
@@ -35,7 +59,7 @@ Assuming that the computer was turned off.
    which will show the previous command - it should be `g.gui.tangible`;
    press `Enter`.
 * Values in the *Scanning* tab are the ones previously entered.
-* Press `Scan` once to make sure it works and get a fresh scan.
+* Press `Scan` once to make sure it works and to get a fresh scan.
 * The dark terminal window will show messages about Kinect (scanner) device
   connected and working.
 * Show the raster layer called `scan` to see what is scanned.
