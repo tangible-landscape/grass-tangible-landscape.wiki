@@ -11,10 +11,62 @@
 
 ## Position of projector and scanner
 
+You need to level the scanner in both directions.
+Use level to get it right, alternatively use software calibration
+to inform you about the angle and iteratively level the sensor.
+Note that we are assuming that the table and the model on it are leveled.
+
 ![Aligned stands](img/calib/aligned_stands.jpg "Aligned stands")
 ![Stands with legs aligned](img/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
 
+## Software calibration
+
+This automatic calibration takes care of relative rotation of the scanner
+and the table (ideally both should be leveled).
+
+* Clear the table under the scanner before you start calibrating, so
+  that the scanner scans only the empty table.
+* Press `Calibrate` button.
+ * Results are automatically stored and used next time.
+ * If you move with the scanner or the table, calibrate again.
+
+You might be able to skip the calibration if you leveled the sensor well
+enough.
+
 ## Setting values in Tangible Landscape dialog
+
+* Put model on the table.
+ * If you don't have a model, build one from sand. Note that if you are
+   using Kinetic sand, you should to make if fluffy before you start
+   building the model. At the begging, you don't need to actually build
+   the model of a landscape, it is enough to have something with
+   approximate size and height of the desired model.
+ * What is important here is to have the height, size and position
+   of the model we will be using later.
+* In the *Layer Manager*, add the digital elevation model you are using
+  as the reference for you physical model.
+ * Set this raster as a reference DEM in the `Scanning` tab in the
+   *Tangible Landscape* dialog.
+ * If you are building the model from sand, add also contours.
+* Move and resize the window to fit the model.
+* In the Layer Manager, add the `scan` layer, so you can see what is scanned.
+* Set the vertical limits to wide enough numbers to encompass model and
+  also the table.
+ * Vertical limits are measured in cm from the scanner down.
+ * Note that the Kinect scanner needs about 5 minutes to warm up. It measures
+   even before that but the vertical distances and limits will change.
+* Set the trim scan values for all the directions to see the whole model
+  but not more than necessary.
+ * This is an iterative process set values, press the `Scan` button
+   and see the result.
+ * Start with large numbers, you should see other things placed on the
+   table.
+ * Make the numbers smaller when you see things on the table.
+ * Make the numbers larger when you are not sure if uou see the whole model.
+
+Note that the horizontal nor vertical limits does not have to be precise
+but more precise numbers will nicely remove hands and other objects
+around the model from the scanning process.
 
 Trim scan (NSEW) is measured from the center of the scanner.
 It is needed when the space around the model is not clear from other things

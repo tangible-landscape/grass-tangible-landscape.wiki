@@ -3,6 +3,10 @@
 * You can show and hide individual layers using checking and unchecking
   the checkbox on the left from layer name.
 * Order of the layers influences which are at the top and thus visible.
+* Once you set your layers and sizes of the windows, you may want to save
+  them as a workspace. There is a button in the toolbar in the top part
+  of the *Layer Manager* window (icon with arrow down), alternatively use
+  `Ctrl+S` shortcut or `File > Workspace > Save`.
 
 ## Start the system
 
@@ -38,25 +42,44 @@ Assuming that the computer was turned off.
 * In the *Analysis* tab, check that there is file a Python file (`.py`)
   which you want to use to run your analysis.
 
-## Turn off the system
+## Turning off the system
 
-* Close the GRASS window from the layer manager.
+When you want to turn off the computer:
+
+* Close the GRASS window from the *Layer Manager*.
 * It asks if you want to close GUI or quit GRASS GIS, select Quit GRASS GIS.
 * Depending on your settings, it may also ask about saving the workspace.
-* Turn off the computer or put it to sleep.
+ * You you want to change this behavior, in *Layer Manager* go to
+ `Settings > Preferences > General` check or uncheck
+ `Ask when quitting wxGUI or closing display`, click `Save`.
+* Turn off the computer.
+* On Ubuntu, use the power symbol in the upper right corner of the screen.
+  It will asks you for confirmation.
+* Turn off the projector.
+ * Note that with most devices, you will need to click the power button
+   twice to confirm turning off.
+ * If you want to unplug the electricity, let the projector cool down first
+   there is usually a indicator of the cooling at the projector itself.
+   For example, the power button on the projector is flashing red on Optoma projectors
+   (which is not well visible when the projector is high).
+   After few minutes after shutting it down, it should save to unplug it.
+
+When you want to suspend the computer:
+
 * On Ubuntu, use the power symbol in the upper right corner of the screen.
   It will asks you for confirmation.
  * If you are not sure what is your suspend seetings, do suspend from
    the menu not by closing the lid. Once it is suspended you can close the lid.
+  * To change the settings, go to Dash, type `System Settings` and
+    find `Power` or just type it. Change action of `When the lid is closed`.
 * Turn off the projector after suspending the computer.
-  * If you are turning off projector using the projector remote control
-  (which is likely), note that with most devices, you need to click the
-  power button twice.
-* If you want to unplug the electricity, let the projector cool down first
-  there is usually a indicator of the cooling at the projector itself.
-  For example, the power button on the projector is flashing red on Optoma projectors
-  (which is not well visible when the projector is high).
-  After few minutes after shutting it down, it should save to unplug it.
+ * See the notes above for details about turning of the projector.
+* Next time, you will wake the computer from suspend, start the projector
+  first, then you should have all the windows in the position you left
+  them in.
+
+If you need to move with the model when the system is off but you plan to
+put t back, mark the position for the model on the table with a pencil or tape.
 
 ## See also
 

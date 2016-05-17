@@ -58,7 +58,7 @@ or a window.
   screw hole in the sensor (Kinect 2 has one) and a (extra) hole in the plate.
 * Attach the plate to the grip fixed at the end of an arm.
 * Position the sensor above the model.
-* Level the sensor.
+* Level the sensor in both directions.
 * To make the setup nicer as well as to avoid the cables being scanned
   lead the cables on the arm back and around the stand down.
 

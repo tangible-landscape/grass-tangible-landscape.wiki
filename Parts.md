@@ -60,11 +60,16 @@ Here are cables which usually don't come with individual devices
 ![Right angle HDMI](img/parts/right_angle_hdmi.jpg "Right angle HDMI adapter")
 ![Extension cord](img/parts/extension_cord.jpg "Power extension cord")
 
+## Table
+
+* Table with light-colored desk
+
 ## Models
 
-### Sand
-
 * Waba Fun Kinetic Sand 11 Lbs ($50)
+* Pad to put a sand model on
+* Rug pad to prevent a model from sliding
+ * Assuming you have a model or a pad for a sand model
 
 ![Kinetic sand](img/parts/kinetic_sand_box.jpg "Box of Kinetic sand")
 
@@ -73,6 +78,11 @@ Here are cables which usually don't come with individual devices
 * Modeling tools
 * Wooden cuboid pieces
 * Box(es) for tools, cubes, buildings, etc.
+* Have some extra sand around
+
+Note that in environments with a lot of people interacting or a lot
+of children, you might need to provide something like disinfection tissues
+to be used before and after using the system.
 
 ![Tools](img/parts/tools.jpg "Tools for modeling sand")
 ![Box with cubes](img/parts/box_with_cubes.jpg "Wooden cubes in a box")
