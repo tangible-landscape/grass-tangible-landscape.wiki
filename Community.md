@@ -48,6 +48,8 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** Setup May 11, 2016
 * **Application:** Interactive model with coastal flooding serious game
 * **Application:** Raspberry Pi setup with animation of shoreline time series
+* **Latitude and longitude:** 33.8463, -77.9659
+
 
 ![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
 ![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")
