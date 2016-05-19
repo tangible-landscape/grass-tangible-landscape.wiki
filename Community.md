@@ -21,17 +21,12 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 #### NCSU Open Source Geospatial Research and Education Laboratory
 
-**Name:** NCSU Open Source Geospatial Research and Education Laboratory
-
-**Institution:** North Carolina State University
-
-**Department:** Center for Geospatial Analytics
-
-**Team:** Anna Petrasova, Vaclav Petras, Helena Mitasova, and Brendan Harmon
-
-**Website:** [http://tangible-landscape.github.io/](http://tangible-landscape.github.io/)
-
-**Latitude and longitude:** 35.7818, -78.6764
+* **Name:** NCSU Open Source Geospatial Research and Education Laboratory
+* **Institution:** North Carolina State University
+* **Department:** Center for Geospatial Analytics
+* **Team:** Anna Petrasova, Vaclav Petras, Helena Mitasova, and Brendan Harmon
+* **Website:** [http://tangible-landscape.github.io/](http://tangible-landscape.github.io/)
+* **Latitude and longitude:** 35.7818, -78.6764
 
 ## <a name="projects">Projects</a>
 
