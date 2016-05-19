@@ -43,10 +43,11 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 #### Bald Head Island Conservancy
 
-* Interactive model with coastal flooding serious game
-* Raspberry Pi setup with animation of shoreline time series
-* Deployed in: May 2016
-* Deployed by: NCSU OSGeoREL
+* **Group name:** NCSU OSGeoREL
+* **Location:** Bald Head Island Conservancy, NC, USA
+* **Date:** Setup May 11, 2016
+* **Application:** Interactive model with coastal flooding serious game
+* **Application:** Raspberry Pi setup with animation of shoreline time series
 
 ![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
 ![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")
@@ -54,7 +55,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 #### NCSU Libraries Coffee and Viz Event Series in the Hunt library
 
 * **Group name:** NCSU OSGeoREL
-* **Location:** Hunt Library, Raleigh, NC, USA
+* **Location:** Hunt Library, NCSU, Raleigh, NC, USA
 * **Date:** January 15, 2016
 * **Application:** Termite serious game
 * **Application:** Coastal flooding serious game
@@ -65,9 +66,12 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ![NCSU Coffee & Viz termite game](img/community/ncsu_coffee_viz_termite_game.jpg "Termite serious game at NCSU Libraries Coffee and Viz Event Series in the Hunt library")
 
-#### NCSU Geospatial modeling and analysis class
+#### NCSU Geospatial modeling and analysis course
 
-* Using Tangible Landscape to explain terrain and surface analysis concepts
-* Lead by NCSU OSGeoREL in spring 2016
+* **Group name:** NCSU OSGeoREL
+* **Location:** Center for Geospatial Analytics, NCSU, Raleigh, NC, USA
+* **Date:** Spring, 2016
+* **Application:** Using Tangible Landscape to explain terrain and surface analysis concepts
+* **Project website:** [geospatial-modeling-course](http://ncsu-osgeorel.github.io/geospatial-modeling-course/)
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
