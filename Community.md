@@ -3,6 +3,7 @@
 Welcome to the Tangible Landscape community. If you have built your own Tangible Landscape system please add it here.
 
 First add details about your team to the [**Groups**](#groups) section so that you can be added to the [map](http://tangible-landscape.github.io/map.html "Map of Tangible Landscape groups"). Please repost your group listing as an [issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues) on the Tangible Landscape website repository. An example [issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues/1).
+
 * Group name
 * Institution
 * Department
@@ -12,7 +13,17 @@ First add details about your team to the [**Groups**](#groups) section so that y
 
 Then add details in the [**Projects**](#projects) section about each project your group has developed.
 
-Also please download, adapt, print, and use the Tangible Landscape [media](https://github.com/tangible-landscape/tangible-landscape-media) such as logos and flyers. The logo and system logo make great stickers!
+* Project title
+* Group name
+* Location
+* Date
+* System / Application
+* Project description
+* Project website
+* Latitude and longitude
+* Images
+
+Also please download, adapt, print, and use the Tangible Landscape [media](https://github.com/tangible-landscape/tangible-landscape-media) such as logos and flyers for your projects. The logo and system logo make great stickers!
 
 ![logo](img/logos/tl_logo.png "Tangible Landscape logo")
 ![system logo](img/logos/tl_system_logo.png "Tangible Landscape system logo")
@@ -42,11 +53,15 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 #### NCSU Libraries Coffee and Viz Event Series in the Hunt library
 
-* Termite serious game
-* Coastal flooding serious game
-* Terrain topography features exploration and learning
-* Managing wildfire animation example
-* Showed by NCSU OSGeoREL on January 15, 2016
+* **Group name:** NCSU OSGeoREL
+* **Location:** Hunt Library, Raleigh, NC, USA
+* **Date:** January 15, 2016
+* **Application:** Termite serious game
+* **Application:** Coastal flooding serious game
+* **Application:** Interactive water flow modeling
+* **Application:** Wildfire management demo
+* **Project website:** [coffee-and-viz](http://ncsu-osgeorel.github.io/coffee-and-viz/hunt.html#/)
+* **Latitude and longitude:** 35.7693, -78.6764
 
 ![NCSU Coffee & Viz termite game](img/community/ncsu_coffee_viz_termite_game.jpg "Termite serious game at NCSU Libraries Coffee and Viz Event Series in the Hunt library")
 
