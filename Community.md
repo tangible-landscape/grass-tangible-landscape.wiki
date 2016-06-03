@@ -9,6 +9,7 @@ First add details about your team to the [**Groups**](#groups) section so that y
 * Department
 * Team members
 * Website
+* Date
 * Latitude and longitude
 
 Then add details in the [**Projects**](#projects) section about each project your group has developed.
@@ -37,6 +38,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Department:** Center for Geospatial Analytics
 * **Team:** Anna Petrasova, Vaclav Petras, Helena Mitasova, and Brendan Harmon
 * **Website:** [http://tangible-landscape.github.io/](http://tangible-landscape.github.io/)
+* **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
 ## <a name="projects">Projects</a>
