@@ -65,7 +65,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Application:** Coastal flooding serious game
 * **Application:** Interactive water flow modeling
 * **Application:** Wildfire management demo
-* **Project website:** [coffee-and-viz](http://ncsu-osgeorel.github.io/coffee-and-viz/hunt.html#/)
+* **Project website:** [coffee-and-viz](http://ncsu-geoforall-lab.github.io/coffee-and-viz/hunt.html#/)
 * **Latitude and longitude:** 35.7693, -78.6764
 
 ![NCSU Coffee & Viz termite game](img/community/ncsu_coffee_viz_termite_game.jpg "Termite serious game at NCSU Libraries Coffee and Viz Event Series in the Hunt library")
@@ -76,6 +76,6 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Location:** Center for Geospatial Analytics, NCSU, Raleigh, NC, USA
 * **Date:** Spring, 2016
 * **Application:** Using Tangible Landscape to explain terrain and surface analysis concepts
-* **Project website:** [geospatial-modeling-course](http://ncsu-osgeorel.github.io/geospatial-modeling-course/)
+* **Project website:** [geospatial-modeling-course](http://ncsu-geoforall-lab.github.io/geospatial-modeling-course/)
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
