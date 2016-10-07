@@ -88,7 +88,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
 
-#### St Johns 
+#### St Johns Tangible Landscape
 
 * Project title: Tangible Landscape as a teaching resource
 * Group name: St Johns College Geography Department with Kartoza
@@ -98,6 +98,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * Project description: The school geography department will use it to teach concepts in geography as well as demonstrate the use of GIS in the classroom. 
 * Project website: n/a
 * Latitude and longitude: -26.17749,28.05655
-* Images
-Setting up: 
+
+![Setting up](img/community/SJC_setting_up.jpg "Setting up")
+
 more to come...
