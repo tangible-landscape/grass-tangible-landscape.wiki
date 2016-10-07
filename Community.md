@@ -41,6 +41,14 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
+* Group name: St Johns College Geography Department with Kartoza
+* Institution: St Johns College
+* Department: Geography
+* Team members: Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, Peter Henning
+* Website: http://stjohnscollege.co.za/ http://kartoza.com 
+* Date: 8 Oct 2016
+* Latitude and longitude: -26.17749,28.05655
+
 ## <a name="projects">Projects</a>
 
 #### Bald Head Island Conservancy
@@ -79,3 +87,17 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Project website:** [geospatial-modeling-course](http://ncsu-geoforall-lab.github.io/geospatial-modeling-course/)
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
+
+#### St Johns 
+
+* Project title: Tangible Landscape as a teaching resource
+* Group name: St Johns College Geography Department with Kartoza
+* Location: St Johns College, Johannesburg, South Africa
+* Date: 8 Oct 2016
+* System / Application: 'Standard' TL setup as per available docs. 
+* Project description: The school geography department will use it to teach concepts in geography as well as demonstrate the use of GIS in the classroom. 
+* Project website: n/a
+* Latitude and longitude: -26.17749,28.05655
+* Images
+Setting up: 
+more to come...
