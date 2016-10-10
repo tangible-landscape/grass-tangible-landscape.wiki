@@ -5,7 +5,7 @@ There are two important settings:
 
 Based on that, the distance between points depends on _Voxel per meter_ (available choices are 640, 512 and lower), not on the distance of the scanner. The distance of the scanner influences the precision, but that's difficult to quantify.
 
-####Kinect v2 field of view
+#### Kinect v2 field of view
 is 70 x 60 degrees which means that to scan 1 m horizontally we get theoretically the minimum Kinect height as (not tested experimentally):
 
     tan(55 degrees * pi / 180) * 0.5 m = 0.71 m
@@ -41,4 +41,4 @@ The minimum vertical dimension in real world is 5.0 mm * scale (e.g. 1000 if sca
 Sand interaction 1.0 cm. (Note: if cell size was 10 ha to fit more onto the table, a 10 ha intervention would always be square. If cells are 1 ha, a 10 ha intervention could be a chain of 10 cells). Raise projector/kinect until 1 cell = 1 cm2.
 
 ### Maximum width 140 cm.
-Thus, maximum viewable extent would be 100m X 140 = 1,400 m or 1.4 km. Thus, max height is 1.2 km. 
+Thus, maximum viewable extent would be 100m X 140 = 1,400 m or 1.4 km. Thus, max height is 1.2 km.

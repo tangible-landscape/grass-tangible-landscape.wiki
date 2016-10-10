@@ -2,7 +2,7 @@
 
 Sculpt a polymer-enriched sand model using Tangible Landscape with the difference analytic (i.e. cut and fill) as a guide. Use Tangible Landscape to continuously scan your model as you sculpt it. Use the difference analysis to compute the difference between your reference elevation and the scanned model. This will show you in near real-time where you need to add and remove sand.
 
-* Acquire elevation data for your landscape. See [[Data sources]] and [[Sample data]].
+* Acquire elevation data for your landscape. See [[Data sources]].
 * Import the elevation data into GRASS GIS as a raster.
 * Compute contours from your elevation raster with the module `r.contour`.
 * Calibrate and setup Tangible Landscape. See [[Using the system]].
@@ -15,7 +15,7 @@ Sculpt a polymer-enriched sand model using Tangible Landscape with the differenc
 * Sculpt the sand using the difference and contours as a guide.
   * Iteratively add sand where `diff` is blue and remove sand where it is red.
 
-Your hands will be scanned in as you work. If you are using a relative color table for the difference this may cause shifts in color. Using an absolute color table solves this issue, but color rules will need to be customized based on the range of values in your elevation map. An example color table: `"-100 black\n-20 red\n0 white\n20 blue\n100 black"`. 
+Your hands will be scanned in as you work. If you are using a relative color table for the difference this may cause shifts in color. Using an absolute color table solves this issue, but color rules will need to be customized based on the range of values in your elevation map. An example color table: `"-100 black\n-20 red\n0 white\n20 blue\n100 black"`.
 
 [![Difference Analytic](img/video/tl_difference.gif)](https://www.youtube.com/watch?v=GmOqo4FCehM)
 
