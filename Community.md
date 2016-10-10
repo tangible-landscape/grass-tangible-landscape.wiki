@@ -47,7 +47,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Institution:** St Johns College
 * **Department:** Geography
 * **Team:** Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, and Peter Henning
-* **Website:** http://stjohnscollege.co.za/ http://kartoza.com 
+* **Website:** http://stjohnscollege.co.za/ and http://kartoza.com 
 * **Date:** 8 Oct 2016
 * **Latitude and longitude:** -26.17749,28.05655
 
