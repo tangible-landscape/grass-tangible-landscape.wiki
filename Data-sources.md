@@ -15,12 +15,10 @@
 ## US digital elevation models
 [National Elevation Dataset on the National Map Viewer](http://viewer.nationalmap.gov/viewer/)
 
-## US orthoimagery}
+## US orthoimagery
 [USGS EROS Orthoimagery web mapping service](http://raster.nationalmap.gov/arcgis/rest/services/Orthoimagery/USGS_EROS_Ortho_1Foot/ImageServer/WMSServer)
 
-```bash
 r.in.wms url=http://raster.nationalmap.gov/arcgis/rest/services/Orthoimagery/USGS_EROS_Ortho_1Foot/ImageServer/WMSServer output=ortho layers=0
-```
 
 ## US soil surveys
 [USDA Web Soil Survey](http://websoilsurvey.sc.egov.usda.gov)
