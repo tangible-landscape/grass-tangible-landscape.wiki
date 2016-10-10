@@ -41,13 +41,15 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
-* Group name: St Johns College Geography Department with Kartoza
-* Institution: St Johns College
-* Department: Geography
-* Team members: Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, Peter Henning
-* Website: http://stjohnscollege.co.za/ http://kartoza.com 
-* Date: 8 Oct 2016
-* Latitude and longitude: -26.17749,28.05655
+#### St Johns College Geography Department with Kartoza
+
+* **Name:** St Johns College Geography Department with Kartoza
+* **Institution:** St Johns College
+* **Department:** Geography
+* **Team:** Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, and Peter Henning
+* **Website:** http://stjohnscollege.co.za/ http://kartoza.com 
+* **Date:** 8 Oct 2016
+* **Latitude and longitude:** -26.17749,28.05655
 
 ## <a name="projects">Projects</a>
 
