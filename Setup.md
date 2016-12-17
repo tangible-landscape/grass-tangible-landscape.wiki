@@ -3,6 +3,8 @@ Note that although the guide is written in a linear way to be easily
 understandable, you may need to iterate some steps to achieve the
 desired settings.
 
+![](img/setup/system_setup.png "Setup")
+
 ## Parts
 
 This guide assumes you have these parts:
