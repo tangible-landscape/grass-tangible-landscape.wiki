@@ -3,10 +3,27 @@
 Execute this in terminal (you will be prompted for administrator password):
 
 ```
-sudo nano /usr/share/applications/project.desktop
+sudo nano /usr/share/applications/grass.desktop
 ```
 
 Copy and paste the following text (use context menu - right click - to do that):
+```
+[Desktop Entry]
+Version=1.0
+Name=GRASS GIS
+Comment=Start GRASS GIS
+Exec=/home/.../grass/bin.x86_64-pc-linux-gnu/grass73
+Icon=/home/.../grass/dist.x86_64-pc-linux-gnu/share/icons/hicolor/scalable/apps/grass.svg
+Terminal=true
+Type=Application
+Categories=GIS;Application;
+```
+Note: adjust this based on your path to GRASS GIS and version of GRASS GIS! Check whether the svg file is present and what is its name (can differ in different versions).
+Once you save this, launch Ubuntu Dash, type GRASS GIS, and then drag the GRASS GIS icon on your task bar (Launcher).
+
+#### GRASS GIS application with workspace
+
+You can also prepare a GRASS workspace file (which saves window position and layers) and load it with that. Then you specify the location, mapset and workspace:
 
 ```
 [Desktop Entry]
@@ -19,11 +36,6 @@ Terminal=true
 Type=Application
 Categories=GIS;Application;
 ```
-Now this is another application in Dash.
-
-## Launcher
-
-Follow the steps for adding application to the Dash. Once it is in the Dash, use drag and drop to put it to Launcher.
 
 ## Desktop
 
