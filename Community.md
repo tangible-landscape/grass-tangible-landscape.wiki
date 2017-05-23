@@ -101,6 +101,9 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * Project website: n/a
 * Latitude and longitude: -26.17749,28.05655
 
+
+![Setting up](img/community/SJC_setting_up.jpg "Setting up")
+
 #### FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale
 Terrengmodeller)
 
@@ -113,9 +116,5 @@ Terrengmodeller)
 * Latitude and longitude: 59.9295957,10.7078504
 
 
-
-
-
-![Setting up](img/community/SJC_setting_up.jpg "Setting up")
 
 more to come...
