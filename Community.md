@@ -112,7 +112,9 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Department:** Hydrological department, GIS Section
 * **Website**: https://www.nve.no/english/
 * **Latitude and longitude:** 59.9295957,10.7078504
-![One landscape -many ideas](https://drive.google.com/file/d/0B0HgV2d82H8zS1Bvd0M4UWV6akk/view?usp=sharing)
+![One landscape - many ideas ](img/community/SJC_setting_up.jpg "One landscape - many ideas")
+
+
 
 
 
