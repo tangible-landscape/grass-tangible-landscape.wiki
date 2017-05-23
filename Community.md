@@ -108,10 +108,11 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 * **Group name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
 * **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
-* **Date:** 23 june 2017 
+* **Date:** Spring, 2017 
 * **Department:** Hydrological department, GIS Section
 * **Website**: https://www.nve.no/english/
 * **Latitude and longitude:** 59.9295957,10.7078504
+
 
 
 
