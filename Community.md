@@ -104,7 +104,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ![Setting up](img/community/SJC_setting_up.jpg "Setting up")
 
-#### **FUDT - Tangible landscape**
+#### **FUDT - Tangible landscape at NVE**
 
 * **Group name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
 * **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
