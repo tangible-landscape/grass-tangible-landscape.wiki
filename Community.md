@@ -101,8 +101,9 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * Project website: n/a
 * Latitude and longitude: -26.17749,28.05655
 
-
 ![Setting up](img/community/SJC_setting_up.jpg "Setting up")
+
+***
 
 #### **FUDT - Tangible landscape at NVE**
 
@@ -113,7 +114,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Website**: https://www.nve.no/english/
 * **Latitude and longitude:** 59.9295957,10.7078504
 
-
+![Workshop with architecture students](img/community/tl_nve.jpg "Workshop at NVE with architecture students")
 
 
 
