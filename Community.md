@@ -51,6 +51,16 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** 8 Oct 2016
 * **Latitude and longitude:** -26.17749,28.05655
 
+#### **FUDT - Tangible landscape at NVE**
+
+* **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
+* **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
+* **Department:** Hydrological department, GIS Section
+* **Team:** Ortega Mora Rengifo Zenon
+* **Date:** Spring, 2017 
+* **Website**: https://www.nve.no/english/
+* **Latitude and longitude:** 59.9295957,10.7078504
+
 ## <a name="projects">Projects</a>
 
 #### Bald Head Island Conservancy
