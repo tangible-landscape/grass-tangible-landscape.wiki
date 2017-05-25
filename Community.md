@@ -62,9 +62,10 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Application:** Raspberry Pi setup with animation of shoreline time series
 * **Latitude and longitude:** 33.8463, -77.9659
 
-
 ![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
 ![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")
+
+***
 
 #### NCSU Libraries Coffee and Viz Event Series in the Hunt library
 
@@ -80,6 +81,8 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ![NCSU Coffee & Viz termite game](img/community/ncsu_coffee_viz_termite_game.jpg "Termite serious game at NCSU Libraries Coffee and Viz Event Series in the Hunt library")
 
+***
+
 #### NCSU Geospatial modeling and analysis course
 
 * **Group name:** NCSU OSGeoREL
@@ -89,6 +92,8 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Project website:** [geospatial-modeling-course](http://ncsu-geoforall-lab.github.io/geospatial-modeling-course/)
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
+
+***
 
 #### St Johns Tangible Landscape
 
@@ -102,6 +107,8 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * Latitude and longitude: -26.17749,28.05655
 
 ![Setting up](img/community/SJC_setting_up.jpg "Setting up")
+
+***
 
 #### **FUDT - Tangible landscape at NVE**
 
