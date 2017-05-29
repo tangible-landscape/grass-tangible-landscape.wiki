@@ -50,7 +50,7 @@ def run_myanalysis(real_elev, scanned_elev, env, **kwargs):
 | eventHandler | event handler object  |  advanced  |
 | env          | environment for running modules  |  always needed, see explanation below  |
 
-
+Certain predefined functionality is defined in `analyses.py`, see example above how to call contours. Custom functionality can be scripted using the Python API, for examples see [Tangible Landscape workflows from FOSS4G NA 2016](https://grasswiki.osgeo.org/wiki/Using_GRASS_GIS_through_Python_and_tangible_interfaces_(workshop_at_FOSS4G_NA_2016)#Tangible_Landscape).
 
 
 ### Advanced tips
