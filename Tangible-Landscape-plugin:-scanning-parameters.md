@@ -13,9 +13,16 @@ The scanned point cloud usually includes all objects including model, sand pile,
 
 **Trim vertically:** Parameters to limit the point cloud vertically by two horizontal planes - top and bottom. The bottom value is the distance from the scanner to the table surface. See following figure.
 
+**Calibration 1:**
+
 **Trim horizontally:** Parameters to limit the point cloud by a bounding box - north, south, east, west. The values represent distances from the scanner to the border of the physical model. See following figure.
 
+**Calibration 2:**
+
 ![](img/calib/extraction.png)
+
+**Trim tolerance:**
+![](img/calib/trimming.png)
 
 ## Georeferencing
 ![](img/plugin/scanning_tab_georef.png)
