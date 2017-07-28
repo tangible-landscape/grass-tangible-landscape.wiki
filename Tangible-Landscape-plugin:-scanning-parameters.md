@@ -9,9 +9,13 @@
 
 The scanned point cloud usually includes all objects including model, sand pile, table, so we need to extract part of the point cloud which represents the physical model.
 
-**Trim vertically:** Parameters to limit the point cloud by two horizontal planes, ...
 
-**Trim horizontally:** 
+
+**Trim vertically:** Parameters to limit the point cloud vertically by two horizontal planes - top and bottom. The bottom value is the distance from the scanner to the table surface. See following figure.
+
+**Trim horizontally:** Parameters to limit the point cloud by a bounding box - north, south, east, west. The values represent distances from the scanner to the border of the physical model. See following figure.
+
+![](img/calib/extraction.png)
 
 ## Georeferencing
 ![](img/plugin/scanning_tab_georef.png)
