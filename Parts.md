@@ -123,5 +123,6 @@ Cables:
 * HoGadget 90-270 Degree HDMI Male to Female Adapter Right Angle
 * VCE HDMI 90 Degree and 270 Degree Male to Female Adapter
 * DIZA100 Any Angle Adjustable Rotation HDMI Male to Female Swivel Adapter Converter Black
+* IEC 320 C14 3 Pin Male to C13 Female PDU PSU UPS Power Right Angle Extension ($10)
 * IEC C14 TO C13 POWER ADAPTER PDU PLUG/SOCKET (or SOCKET UP) 90 DEGREE ($7)
 * IEC 320 C7 to C8 90 Degree Up Down Angled Right Angle AC Power Adapter Extension ($7)
