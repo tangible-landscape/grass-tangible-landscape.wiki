@@ -114,7 +114,6 @@ Stand and arms:
 * Kupo Monitor Adapter ($32)
 * Kupo Baby Stud, 108mm long for 3 & 4 Way Clamp
 * Kupo 9" Baby Plate
-* Kupo Junior Wall Plate, Junior Receiver
 * Kupo Compact Turtle Base ($80)
 * Kupo Petite Clamp for Baby for 5/8 in (16mm) Tubing, KG600712
 * Kupo Boom Arm Support, KG201012
