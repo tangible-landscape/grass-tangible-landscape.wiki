@@ -106,7 +106,9 @@ to be used before and after using the system.
 
 ## Extra or alternative parts
 
-Besides the three alternative setups described at the beginning, there is couple of parts which are optional and can improve or make easier the set setup of projector and scanner.
+Besides the three alternative setups described at the beginning, there is couple of parts which are optional and can improve or make easier the set setup of the projector and the scanner.
+
+Stand and arms:
 
 * Kupo Baby Plate with EZ Grip Finger ($38)
 * Kupo Monitor Adapter ($32)
@@ -116,5 +118,11 @@ Besides the three alternative setups described at the beginning, there is couple
 * Kupo Compact Turtle Base ($80)
 * Kupo Petite Clamp for Baby for 5/8 in (16mm) Tubing, KG600712
 * Kupo Boom Arm Support, KG201012
-* HDMI Adapter, HoGadget 90-270 Degree HDMI Male to Female Adapter Right Angle
-* HDMI Adapter, VCE HDMI 90 Degree and 270 Degree Male to Female Adapter 
+
+Cables:
+
+* HoGadget 90-270 Degree HDMI Male to Female Adapter Right Angle
+* VCE HDMI 90 Degree and 270 Degree Male to Female Adapter
+* DIZA100 Any Angle Adjustable Rotation HDMI Male to Female Swivel Adapter Converter Black
+* IEC C14 TO C13 POWER ADAPTER PDU PLUG/SOCKET (or SOCKET UP) 90 DEGREE ($7)
+* IEC 320 C7 to C8 90 Degree Up Down Angled Right Angle AC Power Adapter Extension ($7)
