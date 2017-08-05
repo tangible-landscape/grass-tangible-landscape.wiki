@@ -114,3 +114,7 @@ Besides the three alternative setups described at the beginning, there is couple
 * Kupo 9" Baby Plate
 * Kupo Junior Wall Plate, Junior Receiver
 * Kupo Compact Turtle Base ($80)
+* Kupo Petite Clamp for Baby for 5/8 in (16mm) Tubing, KG600712
+* Kupo Boom Arm Support, KG201012
+* HDMI Adapter, HoGadget 90-270 Degree HDMI Male to Female Adapter Right Angle
+* HDMI Adapter, VCE HDMI 90 Degree and 270 Degree Male to Female Adapter 
