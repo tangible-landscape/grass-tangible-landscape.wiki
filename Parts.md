@@ -15,6 +15,8 @@ The the long arm which comes with the kit can be cut into two pieces, longer (2/
 
 Instead of the Kupo Grip Arm Support, you can use the Kupo 3 Way Clamp with Kupo Baby Receiver for 3 & 4 Way Clamp to hold a short arm. Another alternative is to use Kupo Convi Clamp with Adjustable Handle instead of the Kupo 3 Way Clamp and use Kupo Grip Head with Hex Stud to hold a short arm. Finally, you can use two C-Stand with Grip Kits in case the projector is very heavy and needs its own stand or the scanner is in different position than the projector.
 
+You can also use equivalent Kupo parts instead of the Avenger parts (all need to have Baby (5/8", 16mm) studs and inner diameters).
+
 ![Complete stand](img/parts/complete_stand.jpg "Completely assembled stand")
 ![Stand arm](img/parts/stand_arm.jpg "Stand and a long arm")
 
