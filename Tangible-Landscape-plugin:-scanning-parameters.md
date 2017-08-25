@@ -38,6 +38,7 @@ After that, the _Trim horizontally_, _N, S, E, W_ fields are adjusted.
 **Trim tolerance:**
 This is used for rectangular models to get rid of fuzzy edges. If the model is not rectangular, this field
 should be empty. The values go from 0 to 1, where high values trim the edges more.
+
 ![](img/calib/trimming.png)
 
 ## Georeferencing
