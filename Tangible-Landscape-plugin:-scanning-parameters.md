@@ -46,6 +46,7 @@ should be empty. The values go from 0 to 1, where high values trim the edges mor
 The scanned model is scaled and georeferenced based on the provided information in these fields.
 If __Reference DEM__ is provided, the scanned model will be translated and scaled to match the
 raster map given in _Reference DEM_. Similarly for __Reference region__.
+
 __Z-exaggeration__ is used when your physical model is vertically exaggerated to highlight terrain features.
 For example if the model is twice exaggerated, use value of 2, and that will vertically scale the scanned DEM
 to run further analysis on the not exaggerated terrain model.
