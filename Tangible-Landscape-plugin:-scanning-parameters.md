@@ -36,10 +36,20 @@ After that, the _Trim horizontally_, _N, S, E, W_ fields are adjusted.
 ![](img/calib/extraction.png)
 
 **Trim tolerance:**
+This is used for rectangular models to get rid of fuzzy edges. If the model is not rectangular, this field
+should be empty. The values go from 0 to 1, where high values trim the edges more.
 ![](img/calib/trimming.png)
 
 ## Georeferencing
 ![](img/plugin/scanning_tab_georef.png)
 
+The scanned model is scaled and georeferenced based on the provided information in these fields.
+If Reference DEM is provided, the scanned model will be translated and scaled to match the
+raster map given in _Reference DEM_. Similarly for _Reference region_.
+Z-exaggeration is used when your physical model is vertically exaggerated to highlight terrain features.
+For example if the model is twice exaggerated, use value of 2, and that will vertically scale the scanned DEM
+to run further analysis on the not exaggerated terrain model.
+
 ## DEM quality
 ![](img/plugin/scanning_tab_quality.png)
+
