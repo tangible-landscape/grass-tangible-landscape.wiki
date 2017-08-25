@@ -13,11 +13,25 @@ The scanned point cloud usually includes all objects including model, sand pile,
 
 **Trim vertically:** Parameters to limit the point cloud vertically by two horizontal planes - top and bottom. The bottom value is the distance from the scanner to the table surface. See following figure.
 
-**Calibration 1:**
-
 **Trim horizontally:** Parameters to limit the point cloud by a bounding box - north, south, east, west. The values represent distances from the scanner to the border of the physical model. See following figure.
 
-**Calibration 2:**
+**Calibration:**
+There are 2 calibration phases. Before the first calibration phase, it is important to keep Kinect running for approximately 10 minutes to warm it up, because during this time the measurement is not stable.
+Press the main _Start_ button and wait. Then stop scanning (using _Stop_ button) and start the calibration.
+Calibration itself launches the scanning, so scanning must be off before that.
+
+_Calibration 1:_ The first phase of calibration procedure estimates the distance between the scanner and the table, and estimates how the scanner is tilted (the scanner axis should be completely perpendicular to the
+table, but often isn't). It is important to remove things from the table before calibration.
+Then press _Calibration 1_ and wait couple seconds.
+Then, _Trim vertically_, _B_ field should be automatically adjusted and rotation matrix
+describing the tilting correction is saved into user settings.
+
+_Calibration 2:_ The second phase of calibration procedure is used when
+we need to find the boundaries of the physical model.
+Put the model on the table and align it with the projector's projection.
+It detects the model boundaries, so it is important to keep the surroundings of the model clear.
+Then press _Calibration 2_ and wait couple seconds.
+After that, the _Trim horizontally_, _N, S, E, W_ fields are adjusted.
 
 ![](img/calib/extraction.png)
 
