@@ -44,12 +44,25 @@ should be empty. The values go from 0 to 1, where high values trim the edges mor
 ![](img/plugin/scanning_tab_georef.png)
 
 The scanned model is scaled and georeferenced based on the provided information in these fields.
-If Reference DEM is provided, the scanned model will be translated and scaled to match the
-raster map given in _Reference DEM_. Similarly for _Reference region_.
-Z-exaggeration is used when your physical model is vertically exaggerated to highlight terrain features.
+If __Reference DEM__ is provided, the scanned model will be translated and scaled to match the
+raster map given in _Reference DEM_. Similarly for __Reference region__.
+__Z-exaggeration__ is used when your physical model is vertically exaggerated to highlight terrain features.
 For example if the model is twice exaggerated, use value of 2, and that will vertically scale the scanned DEM
 to run further analysis on the not exaggerated terrain model.
 
 ## DEM quality
 ![](img/plugin/scanning_tab_quality.png)
+
+There are several parameters which influence the quality of the reconstructed DEM.
+
+__Number of scans__ is the number of scans integrated into the resulting DEM. More scans can better capture details, but take more time.
+
+__Smooth value__ is the level of smoothness applied to the scanned point cloud to reduce noise. It can range between 5 to 15 (in mm), typically we use around 8-12, higher smoothing is better for water flow, lower smoothing for capturing finer details.
+
+__Resolution__ is applied when reconstructing the DEM into a raster. The value is in mm and should correspond to the actual spacing between points, which depends on the distance of the scanner. For most cases we use 2-3 mm.
+If it's lower than the point spacing, interpolation is needed.
+
+__Use interpolation instead of binning__
+Binning is a fast way to reconstruct DEM as raster, each cell has the value of the point falling within that cell. This can result in empty cells. Interpolation is slower however it creates a continuous raster without empty cells and creates smoother surface as well.
+
 
