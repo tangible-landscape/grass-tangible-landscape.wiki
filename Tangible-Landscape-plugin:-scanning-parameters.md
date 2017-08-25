@@ -1,5 +1,7 @@
 # Tangible Landscape plugin: Scanning parameters
 
+This is the description and explanation of tab _Scanning_ of the Tangible Landscape plugin.
+
 ![](img/plugin/scanning_tab.png)
 
 ## Scan geometry
