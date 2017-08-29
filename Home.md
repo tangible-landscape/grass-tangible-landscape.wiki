@@ -11,6 +11,10 @@ Steps to build your own Tangible Landscape system:
 
 User guide:
 * [[Using the system]]
+* Tangible Landscape plugin
+  * [[Tangible Landscape plugin: scanning parameters]]
+  * [[Tangible Landscape plugin: Output]]
+  * [[Tangible Landscape plugin: Analyses]]
 * [[Troubleshooting]]
 
 Notes for specific setups:
