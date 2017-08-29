@@ -28,4 +28,4 @@ def run_myanalysis(scanned_elev, blender_path, env):
 ```
 
 #### Export PLY
-For some applications it is useful to represent the scan as point cloud, By checking this option and providing the path to the file, it will export PLY file for each scan. The file is rewritten every time.
+For some applications it is useful to represent the scan as point cloud. By checking this option and providing the path to the file, it will export PLY file for each scan. The file is rewritten every time.
