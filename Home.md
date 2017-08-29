@@ -8,6 +8,7 @@ Steps to build your own Tangible Landscape system:
 * [[Adjustment and calibration]]
 * [[Model making]]
 * [[Data sources]]
+* [[Data preparation]]
 
 User guide:
 * [[Using the system]]
