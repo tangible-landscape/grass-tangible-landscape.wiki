@@ -1,0 +1,1 @@
+This is the description and explanation of tab Analyses of the Tangible Landscape plugin.
