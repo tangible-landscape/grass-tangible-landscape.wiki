@@ -1,14 +1,3 @@
-## Desktop and displays settings
-
-* On Ubuntu, disable sticky edges to be able to move with windows more
-  freely. Use Dash and type Displays.
-* On Ubuntu, hide launcher (bar) on the projector display. Use Dash
-  and type Displays.
-* Set the displays (screens) on the computer in the way that the projector
-  is on the appropriate side of the computer screen. Do not use mirroring,
-  so you can control normal application windows on the computer screen.
-  On Ubuntu use Dash and type Displays.
-
 
 ## Position of projector and scanner
 
@@ -83,4 +72,15 @@ running
 
 
 
+
+## Desktop and displays settings
+
+* On Ubuntu, disable sticky edges to be able to move with windows more
+  freely. Use Dash and type Displays.
+* On Ubuntu, hide launcher (bar) on the projector display. Use Dash
+  and type Displays.
+* Set the displays (screens) on the computer in the way that the projector
+  is on the appropriate side of the computer screen. Do not use mirroring,
+  so you can control normal application windows on the computer screen.
+  On Ubuntu use Dash and type Displays.
 
