@@ -1,0 +1,1 @@
+This is the description and explanation of tab _Output_ of the Tangible Landscape plugin.
