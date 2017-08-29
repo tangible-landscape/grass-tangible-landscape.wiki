@@ -33,7 +33,6 @@ You can use level to get it approximately right, the rest can be done through so
 Note that we are assuming that the table and the model on it are leveled.
 
 ![Aligned stands](img/calib/aligned_stands.jpg "Aligned stands")
-![Stands with legs aligned](img/setup/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
 
 ## Software calibration
 There are 2 calibration phases. Before the first calibration phase, it is important to keep Kinect running for approximately 10 minutes to warm it up, because during this time the measurement is not stable. Press the main Start button and wait. Then stop scanning (using Stop button) and start the calibration. Calibration itself launches the scanning, so scanning must be off before that.
@@ -82,7 +81,6 @@ running
 
 
 
-![Computer desktop projected on the model](img/calib/desktop.jpg "Second computer desktop projected on the model")
-![Scanning items outside model](img/calib/scanning_outside_model.jpg "Scanning laptop and stand leg outside of the model")
+
 
 
