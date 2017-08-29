@@ -18,7 +18,7 @@ You can also change your interval dynamically during scanning to iteratively det
 
 Here you can specify the path to your Python file where you have all your analyses.
 The button _Create new file with predefined analyses_ allows you to create a new file anywhere and it will already contain examples of analyses (commented out).
-More about these analyses on a separate page.
+More about these analyses in [[Running analyses and developing workflows]].
 
 ### Color calibration for classification
 The purpose of this field is to calibrate colors for applications which need to identify different colored regions, it's used for example with colored moldable material or pieces of felt.
