@@ -61,6 +61,23 @@ See [[Tangible Landscape plugin: scanning parameters]]
  * If you are building the model from sand, add also contours, see [[Tangible Landscape plugin: Analyses]].
 * Move and resize the Map Display window to fit the model.
 * Press _Start_ button to start scanning. You should see something like this in the terminal:
+```
+[Info] [Freenect2Impl] enumerating devices...
+[Info] [Freenect2Impl] 7 usb devices connected
+[Info] [Freenect2Impl] found valid Kinect v2 @2:8 with serial 509076142542
+[Info] [Freenect2Impl] found 1 devices
+creating OpenGL processor
+[Info] [Freenect2DeviceImpl] opening...
+[Info] [Freenect2DeviceImpl] transfer pool sizes rgb: 20*16384 ir: 60*8*33792
+[Info] [Freenect2DeviceImpl] opened
+[Info] [Freenect2DeviceImpl] starting...
+[Info] [Freenect2DeviceImpl] submitting rgb transfers...
+[Info] [Freenect2DeviceImpl] submitting depth transfers...
+[Info] [Freenect2DeviceImpl] started
+[Info] [DepthPacketStreamParser] 1 packets were lost
+running
+[Info] [OpenGLDepthPacketProcessor] avg. time: 4.49882ms -> ~222.28Hz
+```
 * In the Layer Manager, add the `scan` layer, so you can see what is scanned, and the contours.
 
 
