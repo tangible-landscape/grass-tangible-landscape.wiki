@@ -15,6 +15,7 @@ User guide:
   * [[Tangible Landscape plugin: scanning parameters]]
   * [[Tangible Landscape plugin: Output]]
   * [[Tangible Landscape plugin: Analyses]]
+* [[Running analyses and developing workflows]]
 * [[Troubleshooting]]
 
 Notes for specific setups:
