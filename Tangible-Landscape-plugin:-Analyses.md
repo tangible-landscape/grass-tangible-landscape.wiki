@@ -46,5 +46,19 @@ WARNING: Removed a singular subsignature number 1 (-1 remain)
 WARNING: Unreliable clustering. Try a smaller initial number of clusters
 Number of subclasses is 0
 ```
-If at least 2 remain, it might be ok, otherwise, you need to look at the scan and colors and see what could be the problem.
+If at least 2 remain, it might be ok, otherwise, you need to look at the scan and colors and see what could be the problem:
+
+* the felt doesn't cover the patch completely
+* if the projector is not bright enough, the model can have shades from the outside light,
+which may confuse the calibration.
+
+
+You can test the detection of colors with this code snippet:
+```python
+import analyses
+def run_colors(scanned_color, env)
+    analyses.classify_colors(new='detected_patches', group=scanned_color,
+                             compactness=2, threshold=0.3, minsize=10,
+                             useSuperPixels=True, env=env)
+```
 
