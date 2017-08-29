@@ -44,6 +44,8 @@ def run_myanalysis(real_elev, scanned_elev, env, **kwargs):
 | ------------ |:-------------:| -----:|
 | real_elev    | name of the reference DEM |  |
 | scanned_elev | name of the scanned DEM   |   |
+| scanned_color| basename for the RGB rasters, name of imagery group |  |
+| blender_path | path to directory used for coupling with Blender |  |
 | zexag        | currently set vertical exaggeration   |    |
 | giface       | GRASS GUI interface object to access GUI    |  advanced  |
 | update       | update function       |  advanced  |
