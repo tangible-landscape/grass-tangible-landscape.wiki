@@ -17,6 +17,7 @@ User guide:
   * [[Tangible Landscape plugin: Output]]
   * [[Tangible Landscape plugin: Analyses]]
 * [[Running analyses and developing workflows]]
+* [[Working with Activities]]
 * [[Troubleshooting]]
 
 Notes for specific setups:
