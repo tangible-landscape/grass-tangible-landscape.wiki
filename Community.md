@@ -31,7 +31,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ## <a name="groups">Groups</a>
 
-#### NCSU Open Source Geospatial Research and Education Laboratory
+### NCSU Open Source Geospatial Research and Education Laboratory
 
 * **Name:** NCSU Open Source Geospatial Research and Education Laboratory
 * **Institution:** North Carolina State University
@@ -41,7 +41,21 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
-#### St Johns College Geography Department with Kartoza
+### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice
+
+* **Name:** Institute of Geography
+* **Institution:** Pavol Jozef Šafárik University in Košice
+* **Department:** Department of Science
+* **Team:** Dr. Michal Gallay
+* **Date:** October, 2017 
+* **Website**: http://geografia.science.upjs.sk
+* **Latitude and longitude:** 48.728684, 21.248518
+
+
+Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
+
+
+### St Johns College Geography Department with Kartoza
 
 * **Name:** St Johns College Geography Department with Kartoza
 * **Institution:** St Johns College
@@ -51,7 +65,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** 8 Oct 2016
 * **Latitude and longitude:** -26.17749,28.05655
 
-#### **FUDT - Tangible landscape at NVE**
+### **FUDT - Tangible landscape at NVE**
 
 * **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
 * **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
@@ -63,7 +77,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ## <a name="projects">Projects</a>
 
-#### Bald Head Island Conservancy
+### Bald Head Island Conservancy
 
 * **Group name:** NCSU OSGeoREL
 * **Location:** Bald Head Island Conservancy, NC, USA
@@ -77,7 +91,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ***
 
-#### NCSU Libraries Coffee and Viz Event Series in the Hunt library
+### NCSU Libraries Coffee and Viz Event Series in the Hunt library
 
 * **Group name:** NCSU OSGeoREL
 * **Location:** Hunt Library, NCSU, Raleigh, NC, USA
@@ -93,7 +107,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ***
 
-#### NCSU Geospatial modeling and analysis course
+### NCSU Geospatial modeling and analysis course
 
 * **Group name:** NCSU OSGeoREL
 * **Location:** Center for Geospatial Analytics, NCSU, Raleigh, NC, USA
@@ -105,7 +119,20 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ***
 
-#### St Johns Tangible Landscape
+
+### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice
+
+* Project title: Krajina na dotyk
+* Group name: Institute of Geography Pavol Jozef Šafárik University in Košice
+* Department: Department of Science
+* Team: Dr. Michal Gallay, Dr. Ján Kaňuk, Jozef Šupinský, Ján Šašak, Katarína Onačillová, Veronika Krešňáková
+* Date: October, 2017 
+* Latitude and longitude: 48.728684, 21.248518
+* Project description: Simulation and dynamic visualization of geospatial processes
+* Presented at European Researchers' Night: [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
+
+
+### St Johns Tangible Landscape
 
 * Project title: Tangible Landscape as a teaching resource
 * Group name: St Johns College Geography Department with Kartoza
@@ -120,7 +147,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 ***
 
-#### **FUDT - Tangible landscape at NVE**
+### **FUDT - Tangible landscape at NVE**
 
 * **Group name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
 * **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
