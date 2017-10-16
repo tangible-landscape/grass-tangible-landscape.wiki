@@ -54,6 +54,15 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
 
+### Tangible Landscape at University Of Brawijaya, Malang, East Java, Indonesia
+
+* Group name: Geoinformatics Research Group
+* Department: Faculty of Computer Science
+* Institution: University Of Brawijaya
+* Location: Malang, East Java, Indonesia
+* Team: Cendi Tito Rahman, Adhi Isti Febriandhika, Fatwa Ramdani, and M.Chandra Saputra
+* Date: October, 2017 
+* Latitude and longitude: -7.953736, 112.614839
 
 ### St Johns College Geography Department with Kartoza
 
@@ -130,7 +139,6 @@ Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geogra
 * Latitude and longitude: 48.728684, 21.248518
 * Project description: Simulation and dynamic visualization of geospatial processes
 * Presented at European Researchers' Night: [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
-
 
 ### St Johns Tangible Landscape
 
