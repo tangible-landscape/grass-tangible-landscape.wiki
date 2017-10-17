@@ -41,12 +41,11 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 * **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
-### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice
+### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice (IGE)
 
 * **Name:** Institute of Geography
-* **Institution:** Pavol Jozef Šafárik University in Košice
-* **Department:** Department of Science
-* **Team:** Dr. Michal Gallay
+* **Institution:** Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE)
+* **Team:** Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
 * **Date:** October, 2017 
 * **Website**: http://geografia.science.upjs.sk
 * **Latitude and longitude:** 48.728684, 21.248518
@@ -132,9 +131,8 @@ Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geogra
 ### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice
 
 * Project title: Krajina na dotyk
-* Group name: Institute of Geography Pavol Jozef Šafárik University in Košice
-* Department: Department of Science
-* Team: Dr. Michal Gallay, Dr. Ján Kaňuk, Jozef Šupinský, Ján Šašak, Katarína Onačillová, Veronika Krešňáková
+* Institute: Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE)
+* Team: Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
 * Date: October, 2017 
 * Latitude and longitude: 48.728684, 21.248518
 * Project description: Simulation and dynamic visualization of geospatial processes
