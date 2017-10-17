@@ -44,7 +44,7 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 ### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice (IGE)
 
 * **Name:** Institute of Geography
-* **Institution:** Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE)
+* **Institution:** Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE), Slovakia
 * **Team:** Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
 * **Date:** October, 2017 
 * **Website**: http://geografia.science.upjs.sk
@@ -131,7 +131,7 @@ Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geogra
 ### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice
 
 * Project title: Krajina na dotyk
-* Institute: Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE)
+* Institute: Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE), Slovakia
 * Team: Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
 * Date: October, 2017 
 * Latitude and longitude: 48.728684, 21.248518
