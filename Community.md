@@ -53,7 +53,8 @@ Also please download, adapt, print, and use the Tangible Landscape [media](https
 
 Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
 
-### [Tangible Landscape at University Of Brawijaya, Malang, East Java, Indonesia](#Brawijaya-University-Tangible-Landscape)
+### [Tangible Landscape at University Of Brawijaya, Malang, East Java, Indonesia]
+[[Brawijaya University Tangible Landscape]]
 
 * Group name: Geoinformatics Research Group
 * Department: Faculty of Computer Science
