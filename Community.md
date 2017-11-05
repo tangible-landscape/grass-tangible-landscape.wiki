@@ -37,7 +37,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [FUDT](#fudt)
 ---
 
-# NCSU GeoForAll Lab
+## NCSU GeoForAll Lab
 
 * **Name:** NCSU GeoForAll Laboratory
 * **Institution:** North Carolina State University
@@ -47,7 +47,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 * **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
-## NCSU Libraries Coffee and Viz
+### NCSU Libraries Coffee and Viz
 
 * **Location:** Hunt Library, NCSU, Raleigh, NC, USA
 * **Date:** January 15, 2016
@@ -60,7 +60,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 
 ![NCSU Coffee & Viz termite game](img/community/ncsu_coffee_viz_termite_game.jpg "Termite serious game at NCSU Libraries Coffee and Viz Event Series in the Hunt library")
 
-## Bald Head Island Conservancy
+### Bald Head Island Conservancy
 
 * **Location:** Bald Head Island Conservancy, NC, USA
 * **Date:** Setup May 11, 2016
@@ -71,7 +71,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 ![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
 ![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")
 
-## NCSU Geospatial Modeling and Analysis Course
+### NCSU Geospatial Modeling and Analysis Course
 
 * **Location:** Center for Geospatial Analytics, NCSU, Raleigh, NC, USA
 * **Date:** Spring, 2016
@@ -82,7 +82,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 
 ---
 
-# Institute of Geography at Pavol Jozef Šafárik University in Košice
+## Institute of Geography at Pavol Jozef Šafárik University in Košice
 
 * **Name:** Institute of Geography
 * **Institution:** Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE), Slovakia
@@ -91,7 +91,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 * **Website**: http://geografia.science.upjs.sk
 * **Latitude and longitude:** 48.728684, 21.248518
 
-## Krajina na dotyk
+### Krajina na dotyk
 
 * **Location:** Institute of Geography, Pavol Jozef Šafárik University in Košice, Slovakia
 * **Date:** October, 2017
@@ -100,7 +100,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 
 ---
 
-# University Of Brawijaya, Malang, East Java, Indonesia
+## University Of Brawijaya, Malang, East Java, Indonesia
 Project page:
 
 * **Name:** Geoinformatics Research Group
@@ -111,7 +111,7 @@ Project page:
 * **Latitude and longitude:** -7.953736, 112.614839
 * **Website:** http://gis.filkom.ub.ac.id/
 
-## Tangible Landscape for Predicting Landscape Changes
+### Tangible Landscape for Predicting Landscape Changes
 
 * **Location:** Geoinformatics Research Group, University Of Brawijaya,Malang, East Java, Indonesia
 * **Date:** October, 2017
@@ -126,7 +126,7 @@ studying the predicted spread of fire in tropical forests
 
 ---
 
-# St Johns College Geography Department with Kartoza
+## St Johns College Geography Department with Kartoza
 
 * **Name:** St Johns College Geography Department with Kartoza
 * **Institution:** St Johns College
@@ -136,7 +136,7 @@ studying the predicted spread of fire in tropical forests
 * **Date:** 8 Oct 2016
 * **Latitude and longitude:** -26.17749,28.05655
 
-## St Johns Tangible Landscape
+### St Johns Tangible Landscape
 
 * **Location:** St Johns College, Johannesburg, South Africa
 * **Date:** 8 Oct 2016
@@ -148,7 +148,7 @@ studying the predicted spread of fire in tropical forests
 
 ---
 
-# Norwegian Water Resources and Energy Directorate
+## Norwegian Water Resources and Energy Directorate
 
 * **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
 * **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
@@ -158,7 +158,7 @@ studying the predicted spread of fire in tropical forests
 * **Website**: https://www.nve.no/english/
 * **Latitude and longitude:** 59.9295957,10.7078504
 
-## FUDT
+### FUDT
 
 * **Location:** The Norwegian Water Resources and Energy Directorate, Oslo, Norway
 * **Date:** Spring, 2017
