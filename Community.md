@@ -68,8 +68,9 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 * **Application:** Raspberry Pi setup with animation of shoreline time series
 * **Latitude and longitude:** 33.8463, -77.9659
 
+Raspberry Pi Setup        |  Coastal Game
+:-------------------------:|:-------------------------:
 ![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")  |  ![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
-
 
 ### NCSU Geospatial Modeling and Analysis Course
 
