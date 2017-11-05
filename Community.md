@@ -1,108 +1,54 @@
 ## <a name="guide">Community guide</a>
 
-Welcome to the Tangible Landscape community. If you have built your own Tangible Landscape system please add it here.
+Welcome to the Tangible Landscape community.
+If you have built your own Tangible Landscape system please add it here.
+Edit the wiki to add details about your team and projects
+using Tangible Landscape.
 
-First add details about your team to the [**Groups**](#groups) section so that you can be added to the [map](http://tangible-landscape.github.io/map.html "Map of Tangible Landscape groups"). Please repost your group listing as an [issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues) on the Tangible Landscape website repository. An example [issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues/1).
+Please repost your team listing as an
+[issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues)
+on the Tangible Landscape website repository
+so that you can be added to the
+[map](http://tangible-landscape.github.io/map.html "Map of Tangible Landscape groups").
+Here's an example
+[issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues/1).
 
-* Group name
-* Institution
-* Department
-* Team members
-* Website
-* Date
-* Latitude and longitude
-
-Then add details in the [**Projects**](#projects) section about each project your group has developed.
-
-* Project title
-* Group name
-* Location
-* Date
-* System / Application
-* Project description
-* Project website
-* Latitude and longitude
-* Images
-
-Also please download, adapt, print, and use the Tangible Landscape [media](https://github.com/tangible-landscape/tangible-landscape-media) such as logos and flyers for your projects. The logo and system logo make great stickers!
+Also please download, adapt, print, and use the Tangible Landscape
+[media](https://github.com/tangible-landscape/tangible-landscape-media)
+such as logos and flyers for your projects.
+The logo and system logo make great [stickers](https://www.stickermule.com/)!
 
 ![logo](img/logos/tl_logo.png "Tangible Landscape logo")
 ![system logo](img/logos/tl_system_logo.png "Tangible Landscape system logo")
 
-## <a name="groups">Groups</a>
+---
+## Contents
+1. [**NCSU GeoForAll Lab**](#ncsu-geoforall-lab)
+    1. [NCSU Libraries Coffee and Viz](#ncsu-libraries-coffee-and-viz)
+    2. [Bald Head Island Conservancy](#bald-head-island-conservancy)
+    3. [NCSU Geospatial Modeling and Analysis Course](#ncsu-geospatial-modeling-and-analysis-course)
+2. [**Institute of Geography at Pavol Jozef Šafárik University in Košice**](#institute-of-geography-at-pavol-jozef-safarik-university-in-kosice)
+    1. [Krajina na dotyk](#krajina-na-dotyk)
+3. [**University of Brawijaya, Malang, East Java, Indonesia**](#university-of-brawijaya-malang-east-java-indonesia)
+    1. [Tangible Landscape for Predicting Landscape Changes](#tangible-landscape-for-predicting-landscape-changes)
+4. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
+    1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
+5. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
+    1. [FUDT](#fudt)
+---
 
-### NCSU Open Source Geospatial Research and Education Laboratory
+## NCSU GeoForAll Lab
 
-* **Name:** NCSU Open Source Geospatial Research and Education Laboratory
+* **Name:** NCSU GeoForAll Laboratory
 * **Institution:** North Carolina State University
 * **Department:** Center for Geospatial Analytics
-* **Team:** Anna Petrasova, Vaclav Petras, Helena Mitasova, and Brendan Harmon
+* **Team:** Anna Petrasova, Vaclav Petras, Payam Tabrizian, Helena Mitasova, and Brendan Harmon
 * **Website:** [http://tangible-landscape.github.io/](http://tangible-landscape.github.io/)
 * **Date:** November 20, 2013
 * **Latitude and longitude:** 35.7818, -78.6764
 
-### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice (IGE)
+### NCSU Libraries Coffee and Viz
 
-* **Name:** Institute of Geography
-* **Institution:** Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE), Slovakia
-* **Team:** Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
-* **Date:** October, 2017 
-* **Website**: http://geografia.science.upjs.sk
-* **Latitude and longitude:** 48.728684, 21.248518
-
-
-Presented at [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
-
-### [Tangible Landscape at University Of Brawijaya, Malang, East Java, Indonesia]
-Project page: [[Brawijaya University Tangible Landscape]]
-
-* Group name: Geoinformatics Research Group
-* Department: Faculty of Computer Science
-* Institution: University Of Brawijaya
-* Location: Malang, East Java, Indonesia
-* Team: Cendi Tito Rahman, Adhi Isti Febriandhika, Fatwa Ramdani, and M.Chandra Saputra
-* Date: October, 2017 
-* Latitude and longitude: -7.953736, 112.614839
-
-### St Johns College Geography Department with Kartoza
-
-* **Name:** St Johns College Geography Department with Kartoza
-* **Institution:** St Johns College
-* **Department:** Geography
-* **Team:** Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, and Peter Henning
-* **Website:** http://stjohnscollege.co.za/ and http://kartoza.com 
-* **Date:** 8 Oct 2016
-* **Latitude and longitude:** -26.17749,28.05655
-
-### **FUDT - Tangible landscape at NVE**
-
-* **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
-* **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
-* **Department:** Hydrological department, GIS Section
-* **Team:** Ortega Mora Rengifo Zenon
-* **Date:** Spring, 2017 
-* **Website**: https://www.nve.no/english/
-* **Latitude and longitude:** 59.9295957,10.7078504
-
-## <a name="projects">Projects</a>
-
-### Bald Head Island Conservancy
-
-* **Group name:** NCSU OSGeoREL
-* **Location:** Bald Head Island Conservancy, NC, USA
-* **Date:** Setup May 11, 2016
-* **Application:** Interactive model with coastal flooding serious game
-* **Application:** Raspberry Pi setup with animation of shoreline time series
-* **Latitude and longitude:** 33.8463, -77.9659
-
-![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
-![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")
-
-***
-
-### NCSU Libraries Coffee and Viz Event Series in the Hunt library
-
-* **Group name:** NCSU OSGeoREL
 * **Location:** Hunt Library, NCSU, Raleigh, NC, USA
 * **Date:** January 15, 2016
 * **Application:** Termite serious game
@@ -114,11 +60,19 @@ Project page: [[Brawijaya University Tangible Landscape]]
 
 ![NCSU Coffee & Viz termite game](img/community/ncsu_coffee_viz_termite_game.jpg "Termite serious game at NCSU Libraries Coffee and Viz Event Series in the Hunt library")
 
-***
+### Bald Head Island Conservancy
 
-### NCSU Geospatial modeling and analysis course
+* **Location:** Bald Head Island Conservancy, NC, USA
+* **Date:** Setup May 11, 2016
+* **Application:** Interactive model with coastal flooding serious game
+* **Application:** Raspberry Pi setup with animation of shoreline time series
+* **Latitude and longitude:** 33.8463, -77.9659
 
-* **Group name:** NCSU OSGeoREL
+![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC coastal game")
+![bhic rpi](img/community/bhic_rpi.jpg "bhic rpi")
+
+### NCSU Geospatial Modeling and Analysis Course
+
 * **Location:** Center for Geospatial Analytics, NCSU, Raleigh, NC, USA
 * **Date:** Spring, 2016
 * **Application:** Using Tangible Landscape to explain terrain and surface analysis concepts
@@ -126,48 +80,92 @@ Project page: [[Brawijaya University Tangible Landscape]]
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
 
-***
+---
 
+## Institute of Geography at Pavol Jozef Šafárik University in Košice
 
-### Tangible Landscape at Institute of Geography at Pavol Jozef Šafárik University in Košice
+* **Name:** Institute of Geography
+* **Institution:** Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE), Slovakia
+* **Team:** Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
+* **Date:** October, 2017
+* **Website**: http://geografia.science.upjs.sk
+* **Latitude and longitude:** 48.728684, 21.248518
 
-* Project title: Krajina na dotyk
-* Institute: Institute of Geography, Faculty of Science, Pavol Jozef Šafárik University in Košice (IGE), Slovakia
-* Team: Jaroslav Hofierka, Ján Kaňuk, Michal Gallay, Jozef Šupinský, Ján Šašak
-* Date: October, 2017 
-* Latitude and longitude: 48.728684, 21.248518
-* Project description: Simulation and dynamic visualization of geospatial processes
-* Presented at European Researchers' Night: [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
+### Krajina na dotyk
+
+* **Location:** Institute of Geography, Pavol Jozef Šafárik University in Košice, Slovakia
+* **Date:** October, 2017
+* **Application:** Simulation and dynamic visualization of geospatial processes
+* **Presented at:** European Researchers' Night, [__Krajina na dotyk počas Noci výskumníkov 2017__](http://geografia.science.upjs.sk/index.php/en/19-zo-zivota-ustavu/441-krajina-na-dotyk-pocas-noci-vyskumnikov)
+
+---
+
+## University Of Brawijaya, Malang, East Java, Indonesia
+Project page:
+
+* **Name:** Geoinformatics Research Group
+* **Department:** Faculty of Computer Science
+* **Institution:** University Of Brawijaya
+* **Location:** Malang, East Java, Indonesia
+* **Team:** Cendi Tito Rahman, Adhi Isti Febriandhika, Fatwa Ramdani, and M.Chandra Saputra
+* **Latitude and longitude:** -7.953736, 112.614839
+* **Website:** http://gis.filkom.ub.ac.id/
+
+### Tangible Landscape for Predicting Landscape Changes
+
+* **Location:** Geoinformatics Research Group, University Of Brawijaya,Malang, East Java, Indonesia
+* **Date:** October, 2017
+* **Application:** Simulation Of Changing Of Hydrology Condition Due To Cement Raw Material Exploitation Of Karst Area and
+simulation of Forecasts of Spreading Fire in Tropical Forests
+* **Description:** Studying the impact of surface hydrological changes in karst areas due to mining and
+studying the predicted spread of fire in tropical forests
+* **Project page:** [[Brawijaya University Tangible Landscape]]
+
+![1](https://raw.githubusercontent.com/cenditito/ina_tl/master/1.png)
+![2](https://raw.githubusercontent.com/cenditito/ina_tl/master/2.png)
+
+---
+
+## St Johns College Geography Department with Kartoza
+
+* **Name:** St Johns College Geography Department with Kartoza
+* **Institution:** St Johns College
+* **Department:** Geography
+* **Team:** Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, and Peter Henning
+* **Website:** http://stjohnscollege.co.za/ and http://kartoza.com
+* **Date:** 8 Oct 2016
+* **Latitude and longitude:** -26.17749,28.05655
 
 ### St Johns Tangible Landscape
 
-* Project title: Tangible Landscape as a teaching resource
-* Group name: St Johns College Geography Department with Kartoza
-* Location: St Johns College, Johannesburg, South Africa
-* Date: 8 Oct 2016
-* System / Application: 'Standard' TL setup as per available docs. 
-* Project description: The school geography department will use it to teach concepts in geography as well as demonstrate the use of GIS in the classroom. 
-* Project website: n/a
-* Latitude and longitude: -26.17749,28.05655
+* **Location:** St Johns College, Johannesburg, South Africa
+* **Date:** 8 Oct 2016
+* **Application:** Tangible Landscape as a teaching resource
+* **Setup:** 'Standard' TL setup as per available docs
+* **Description:** The school geography department will use it to teach concepts in geography and demonstrate the use of GIS in the classroom
 
 ![Setting up](img/community/SJC_setting_up.jpg "Setting up")
 
-***
+---
 
-### **FUDT - Tangible landscape at NVE**
+## Norwegian Water Resources and Energy Directorate
 
-* **Group name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
+* **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
 * **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
-* **Date:** Spring, 2017 
 * **Department:** Hydrological department, GIS Section
+* **Team:** Ortega Mora Rengifo Zenon
+* **Date:** Spring, 2017
 * **Website**: https://www.nve.no/english/
 * **Latitude and longitude:** 59.9295957,10.7078504
 
+### FUDT
+
+* **Location:** The Norwegian Water Resources and Energy Directorate, Oslo, Norway
+* **Date:** Spring, 2017
+* **Application:** ...
+
 ![Workshop with architecture students](img/community/tl_nve.jpg "Workshop at NVE with architecture students")
 
+---
 
-
-
-
-
-more to come...
+More to come...
