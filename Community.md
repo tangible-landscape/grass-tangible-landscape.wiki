@@ -122,8 +122,9 @@ simulation of Forecasts of Spreading Fire in Tropical Forests
 studying the predicted spread of fire in tropical forests
 * **Project page:** [[Brawijaya University Tangible Landscape]]
 
-![1](https://raw.githubusercontent.com/cenditito/ina_tl/master/1.png)
-![2](https://raw.githubusercontent.com/cenditito/ina_tl/master/2.png)
+     |  
+:-------------------------:|:-------------------------:
+![](https://raw.githubusercontent.com/cenditito/ina_tl/master/1.png) | ![](https://raw.githubusercontent.com/cenditito/ina_tl/master/2.png)
 
 ---
 
