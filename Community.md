@@ -35,6 +35,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
 5. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
     1. [FUDT](#fudt)
+1. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
 ---
 
 ## NCSU GeoForAll Lab
@@ -167,6 +168,16 @@ studying the predicted spread of fire in tropical forests
 * **Application:** ...
 
 ![Workshop with architecture students](img/community/tl_nve.jpg "Workshop at NVE with architecture students")
+
+---
+
+## LSU Landscape Architecture
+
+* **Institution:** Louisiana State University
+* **Department:** Robert Reich School of Landscape Architecture
+* **Team:** Brendan Harmon
+* **Date:** December, 2017
+* **Latitude and longitude:** 30.411775, -91.180909
 
 ---
 
