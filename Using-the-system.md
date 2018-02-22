@@ -35,45 +35,34 @@
 ## Turning off the system
 
 When you want to turn off the computer:
-
-* Close the GRASS window from the *Layer Manager*.
-* It asks if you want to close GUI or quit GRASS GIS, select Quit GRASS GIS.
-* Depending on your settings, it may also ask about saving the workspace.
- * You you want to change this behavior, in *Layer Manager* go to
- `Settings > Preferences > General` check or uncheck
- `Ask when quitting wxGUI or closing display`, click `Save`.
-* Turn off the computer.
-* On Ubuntu, use the power symbol in the upper right corner of the screen.
-  It will asks you for confirmation.
-* Turn off the projector.
- * Note that with most devices, you will need to click the power button
-   twice to confirm turning off.
- * If you want to unplug the electricity, let the projector cool down first
+1. Stop scanning with `Stop` button and press `Close` in Tangible Landscape plugin.
+1. Close the GRASS window from the *Layer Manager*.
+   * It asks if you want to close GUI or quit GRASS GIS, select Quit GRASS GIS.
+   * Depending on your settings, it may also ask about saving the workspace.
+   * **TIP:** If you want to change this behavior, in *Layer Manager* go to `Settings > Preferences > General` check or uncheck `Ask when quitting wxGUI or closing display`, click `Save`.
+1. Turn off the computer.
+   * On Ubuntu, use the power symbol in the upper right corner of the screen. It will asks you for confirmation.
+1. Turn off the projector.
+   * Note that with most devices, you will need to click the power button twice to confirm turning off.
+   * If you want to unplug the electricity, let the projector cool down first
    there is usually a indicator of the cooling at the projector itself.
-   For example, the power button on the projector is flashing red on Optoma projectors
-   (which is not well visible when the projector is high).
    After few minutes after shutting it down, it should save to unplug it.
 
 When you want to suspend the computer:
 
-* On Ubuntu, use the power symbol in the upper right corner of the screen.
+1. On Ubuntu, use the power symbol in the upper right corner of the screen.
   It will asks you for confirmation.
- * If you are not sure what is your suspend seetings, do suspend from
-   the menu not by closing the lid. Once it is suspended you can close the lid.
-  * To change the settings, go to Dash, type `System Settings` and
-    find `Power` or just type it. Change action of `When the lid is closed`.
-* Turn off the projector after suspending the computer.
- * See the notes above for details about turning of the projector.
-* Next time, you will wake the computer from suspend, start the projector
+1. Turn off the projector after suspending the computer.
+1. Next time, you will wake the computer from suspend, start the projector
   first, then you should have all the windows in the position you left
   them in.
 
 If you need to move with the model when the system is off but you plan to
-put t back, mark the position for the model on the table with a pencil or tape.
+put it back, mark the position for the model on the table with a pencil or tape.
 
 ## See also
 
 * [[Troubleshooting]]
 * [[Adding icon for specific setup to Dash, Launcher or Desktop]]
 * [[Coastal game]]
-* [[Adjustment and calibration]]
+* [[Calibration]]
