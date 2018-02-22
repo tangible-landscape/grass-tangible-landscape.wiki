@@ -2,13 +2,12 @@ See list of deployed setups at our [[Community]] page and add our own.
 
 Build your own Tangible Landscape system:
 * [[Parts]]
-* [[Model making]]
 * [[Setup]]
 * [Software installation instructions](https://github.com/tangible-landscape/grass-tangible-landscape/blob/master/README.md) (in the README file)
- * [[Adding icon for specific setup to Dash, Launcher or Desktop]]
 * [[Adjustment and calibration]]
 * [[Data sources]]
 * [[Data preparation]]
+* [[Model making]]
 
 User guide:
 * [[Using the system]]
