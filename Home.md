@@ -5,7 +5,7 @@ Build your own Tangible Landscape system:
 * [[Setup]]
 * [Software installation instructions](https://github.com/tangible-landscape/grass-tangible-landscape/blob/master/README.md) (in the README file)
 * [[Calibration]]
-* [[Model making]]
+
 
 User guide:
 * [[Using the system]]
@@ -20,6 +20,9 @@ User guide:
 Data preparation:
 * [[Data sources]]
 * [[DEM preparation]]
+
+Making models:
+* [[Model making]]
 
 Notes for specific setups:
 * [[Coastal game]]
