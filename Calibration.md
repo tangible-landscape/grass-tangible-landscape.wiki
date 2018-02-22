@@ -23,7 +23,7 @@ Note: the _Trim vertically_ and _Trim horizontaly_ can be adjusted manually in c
 
 ## Setting values in Tangible Landscape dialog
 
-See [[Tangible Landscape plugin: scanning parameters]]
+See [[Tangible Landscape plugin: Scanning]]
 * Have the model on the table.
   * If you don't have a model, build one from sand. Note that if you are
    using Kinetic sand, you should to make if fluffy before you start
@@ -31,7 +31,7 @@ See [[Tangible Landscape plugin: scanning parameters]]
    the model of a landscape, it is enough to have something with
    approximate size and height of the desired model.
 * Set your reference DEM raster in the `Scanning` tab in the
-   *Tangible Landscape* dialog ( [[Tangible Landscape plugin: scanning parameters]]).
+   *Tangible Landscape* dialog ( [[Tangible Landscape plugin: Scanning]]).
   * If you are building the model from sand, add also contours, see [[Tangible Landscape plugin: Analyses]].
 * Move and resize the Map Display window to fit the model.
 * Press _Start_ button to start scanning. You should see something like this in the terminal:
