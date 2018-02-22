@@ -1,4 +1,4 @@
-See list of deployed setups at our [[Community]] page and add our own.
+See list of deployed setups at our [[Community]] page and add your own.
 
 Build your own Tangible Landscape system:
 * [[Parts]]
