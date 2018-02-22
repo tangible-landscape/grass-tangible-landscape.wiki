@@ -3,7 +3,8 @@
 1. Start the projector (you might need to use the power button on
   the remote control if the projector is too high).
 1. Start the computer.
-1. Start GRASS GIS. The icon is green and white.
+1. Start GRASS GIS. The icon is green and white. 
+![GRASS GIS icon](img/logos/grass_launch.png "GRASS GIS icon")
 1. Select appropriate GRASS Database directory, Location and Mapset in the dialog. This should be data you already prepared ahead.
    * **TIP:** If you ran it previously, it will remember the selected mapset from last time. 
 1. Press `Start GRASS session`.
