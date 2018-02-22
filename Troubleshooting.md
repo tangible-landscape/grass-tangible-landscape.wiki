@@ -14,5 +14,5 @@
 
 ## See also
 
-* [[Adjustment and calibration]]
+* [[Calibration]]
 * [[Using the system]]
