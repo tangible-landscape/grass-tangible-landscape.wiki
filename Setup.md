@@ -138,27 +138,18 @@ The projector, sensor, table, and the model should be all aligned.
 ![Tilted projector](img/setup/tilted_projector.jpg "Projector tilted back to project on the model but not creating shade from the sensor")
 ![Positioning projector](img/setup/positioning_projector.jpg "Positioning the projector high enough to project on the model")
 
-## Setting the computer
+## Preparing the computer
+This has to be done only with new setup and new computer.
+In Ubuntu, go to Dash (Ubuntu logo in upper left corner) and type `Displays`.
+* Set rotation and position of the displays to match your physical setup (do not mirror).
+  You will probably need to change the rotation of the projector
+  display to `180 Degrees`. Alternatively, rotation can be sometimes set directly on the projector.
+* Turn off sticky edges.
+* In `Launcher placement` select only the built-in display so that the side bar on the projected screen does not show up and take any space.
 
-* Set rotation and position of the displays to match your physical setup.
- * In Ubuntu, go to Dash (Ubuntu logo in upper left corner) and type
-   `Displays`. You will probably need to change the rotation of the projector
-   display to `180 Degrees`.
-* Turn off sticky edges or any similar settings which changes size of the
-  windows automatically when they are moved to edge of the screen.
- * In Ubuntu, go again to `Displays` and set *Sticky edges* to `OFF`.
-* Turn off the system side bars or menu bars or make them hide.
- * In case your projector is small and model large, you definitively want
-   to do this to get more space to manipulate with the *Map Display* window.
- * This is also good just to get a cleaner space visually around the model.
- * In Ubuntu, go again to `Displays` and set *Launcher placement* to the
-   computer primary display only.
-* Set desktop background to something non-distracting.
- * In Ubuntu, go to `Apperance` (type `Appearance` in Dash or go through
-   *System Settings*) and in look set background, for example, to black color.
-* On Ubuntu, it might be good change the default theme *Ambiance* to
-  *Radiance* since it has light window title bars which are more visible
-  than the dark ones.
+
+Set desktop background to something non-distracting:
+* In Ubuntu, go to `Appearance` (type `Appearance` in Dash) and in look set background to `Colors and Gradients` to set solid color, for example grey.
 
 ## Complete setup
 
