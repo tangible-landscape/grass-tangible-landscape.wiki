@@ -252,7 +252,7 @@ def run_freeplay(scanned_elev, eventHandler, env, **kwargs):
 [[https://github.com/gcmillar/TL-Images/blob/master/Tangible%20Landscape%20Dialogue%20-%20Operator%20View.png|alt=Tangible_Landscape_Dialogue-Operator_View]]
 
 ### TL Operator Steps
-1. To ensure each model is properly aligned, make sure the correct model is under the Kinetic and click “Align”.  The kinetic will project the contours lines for that model. Make sure the contours properly align with the model and adjust the model as needed. Once you are satisfied, click “Align” again. This will end the contour projection.
+1. To ensure each model is properly aligned, make sure the correct model is under the Kinect and click “Align”.  The Kinect will project the contours lines for that model. Make sure the contours properly align with the model and adjust the model as needed. Once you are satisfied, click “Align” again. This will end the contour projection.
 2. If the task has a “Calibrate” button (see above figure), press it after making sure the correct model is in place. The button text will change to “Calibrating…”, wait for it to change back to “Calibrate”.
    * See list below for the tasks that have the calibrate button (ones not listed do not have calibrate button):
       * Task 1: Drain
