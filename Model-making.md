@@ -63,7 +63,7 @@ Models should be pre-casted well in advance of their use (e.g., ~2 hours before)
 10. Before removing the model cover, make sure the base and model sides and corners are perfectly aligned, this is very important for the Kinect to properly project the landscape on the sand. Once the model and base are fully aligned, gently remove the model cover from the sand and check for any defects. Repair any minor issues and if any big issues such as a corner collapsing occurs, remake the model.
 11. Repeat this entire process for each model you are preparing from scratch.
 
-Storage of models 
+### Storage of models 
 * Once each model is finished, CAREFULLY store them. If the model shifts, you will need to recast the model by putting the model cover back over the sand, flipping the entire model and repacking the existing sand. Repeat steps 5 through 9 under the “How to prepare the models” section above to recast the model.
 * Also, when storing the model, the base label should face directly to the back. This is to make it easier for the experimenter to transfer the models from their storage location to the Tangible Landscape station.
 
