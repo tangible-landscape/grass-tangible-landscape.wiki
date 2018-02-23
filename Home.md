@@ -26,7 +26,6 @@ Making models:
 
 Notes for specific setups:
 * [[Coastal game]]
-* [[GAPS]]
 
 Historical pages:
 * [[Technical notes]]
