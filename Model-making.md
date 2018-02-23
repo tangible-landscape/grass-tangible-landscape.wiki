@@ -51,9 +51,11 @@ Models should be pre-casted well in advance of their use (e.g., ~2 hours before)
 4. Now start compressing the first layer of sand, again paying special attention to the corners and sides.
 5. Repeat this process until the model is filled to the top, making sure each layer is fully compressed, especially the sides and corners.
 6. Once you feel confident the model is adequately filled and compressed, use the wooden rod to scrape excess sand from the model.
+
 [[https://github.com/gcmillar/TL-Images/blob/master/Model_Making1.png|alt=model_making1]]
 7. Now fill any holes or cavities you see and again scrape the excess sand. Repeat this process until you have a smooth surface.
 8. Once you have a smooth surface, you need to connect the model with the base. Lay the base on the model so that the base label lays directly on the model label. This enables the experimenter to know which direction is north and ensures the model will be placed properly on the experimental station (label facing north) (see below figure with blue annotation).
+
 [[https://github.com/gcmillar/TL-Images/blob/master/Model_Making2.png|alt=model_making2]]
 9. Once the base and model are connected, pick up both with a strong grip and flip them so the base is now the bottom. (Be careful, the heavier models can be a bit difficult to flip. If you are a smaller stature person, you may need help flipping the heavier models).
 10. Before removing the model cover, make sure the base and model sides and corners are perfectly aligned, this is very important for the Kinect to properly project the landscape on the sand. Once the model and base are fully aligned, gently remove the model cover from the sand and check for any defects. Repair any minor issues and if any big issues such as a corner collapsing occurs, remake the model.
@@ -62,6 +64,7 @@ Models should be pre-casted well in advance of their use (e.g., ~2 hours before)
 Storage of models 
 * Once each model is finished, CAREFULLY store them. If the model shifts, you will need to recast the model by putting the model cover back over the sand, flipping the entire model and repacking the existing sand. Repeat steps 5 through 9 under the “How to prepare the models” section above to recast the model.
 * Also, when storing the model, the base label should face directly to the back. This is to make it easier for the experimenter to transfer the models from their storage location to the Tangible Landscape station.
+
 [[https://github.com/gcmillar/TL-Images/blob/master/model_storage.png|alt=model_storage_example]]
 
 ## 3D printed molds for sand casting
