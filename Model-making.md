@@ -41,6 +41,7 @@ def run_difference(real_elev, scanned_elev, env, **kwargs):
 1. Put the base on the model, pick up both with a strong grip and flip them so the base is now the bottom. (Be careful, the heavier models can be a bit difficult to flip. If you are a smaller stature person, you may need help flipping the heavier models).
 1. Before removing the model cover, make sure the base and model sides and corners are perfectly aligned, this is very important for the Kinect to properly project the landscape on the sand. Once the model and base are fully aligned, gently remove the model cover from the sand.
 
+![Model casting](img/models/model_casting.png "model casting")
 
 ## CNC routed models
 
