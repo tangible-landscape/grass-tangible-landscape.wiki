@@ -35,7 +35,8 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
 5. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
     1. [Alta Dam Exposition](#alta-dam-exposition)
-1. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
+6. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
+    1. [Serious Games for Jean Lafitte](#serious-games-for-jean-lafitte)
 ---
 
 ## NCSU GeoForAll Lab
@@ -162,10 +163,7 @@ studying the predicted spread of fire in tropical forests
 * **Latitude and longitude:** 59.9295957,10.7078504
 
 ### Alta Dam Exposition
-
-Alta Dam Model | Tangible Landscape Setup
-:-------------------------:|:-------------------------:
-![Alta Dam 2](img/community/nve_tl_alta_1.jpg)  |  ![Alta Dam 2](img/community/nve_tl_alta_2.jpg)
+![Alta Dam Model](img/community/nve_tl_alta_2.jpg)
 
 ---
 
