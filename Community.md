@@ -34,7 +34,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 4. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
 5. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
-    1. [FUDT](#fudt)
+    1. [Alta Dam Exposition](#alta-dam-exposition)
 1. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
 ---
 
@@ -161,13 +161,11 @@ studying the predicted spread of fire in tropical forests
 * **Website**: https://www.nve.no/english/
 * **Latitude and longitude:** 59.9295957,10.7078504
 
-### FUDT
+### Alta Dam Exposition
 
-* **Location:** The Norwegian Water Resources and Energy Directorate, Oslo, Norway
-* **Date:** Spring, 2017
-* **Application:** ...
-
-![Workshop with architecture students](img/community/tl_nve.jpg "Workshop at NVE with architecture students")
+Alta Dam Model | Tangible Landscape Setup
+:-------------------------:|:-------------------------:
+![Alta Dam 2](img/community/nve_tl_alta_1.jpg)  |  ![Alta Dam 2](img/community/nve_tl_alta_2.jpg)
 
 ---
 
@@ -178,6 +176,23 @@ studying the predicted spread of fire in tropical forests
 * **Team:** Brendan Harmon
 * **Date:** December, 2017
 * **Latitude and longitude:** 30.411775, -91.180909
+
+
+### Serious Games for Jean Lafitte
+
+* **Location:** College of Art and Design, LSU, Baton Rouge, LA, USA
+* **Date:** April 27, 2016
+* **Application:** [Stormwater game](https://photos.app.goo.gl/jlFrmngbN2VIcp702)
+* **Application:** [Levee game](https://photos.app.goo.gl/aj6ECB2rx8CFMHo39)
+* **Project website:** [participatory-design-studio](https://github.com/baharmon/participatory-design-studio)
+
+Stormwater Design | Stormwater Viz
+:-------------------------:|:-------------------------:
+![Stormwater 1](img/community/stormwater_game_3.jpg)  |  ![Stormwater 2](img/community/stormwater_game_1.jpg)
+
+Levee Building | Flood Simulation
+:-------------------------:|:-------------------------:
+![Flood 1](img/community/flood_game_6.jpg)  |  ![Flood 2](img/community/flood_game_11.jpg)
 
 ---
 
