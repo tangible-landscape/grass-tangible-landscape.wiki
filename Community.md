@@ -30,7 +30,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 1. [**National Geospatial Intelligence Agency**](#national-geospatial-intelligence-agency)
 1. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
-1. [**Palacký University Olomouc**](#palacky-university-olomouc)
+1. [**Palacký University Olomouc**](#palacký-university-olomouc)
 1. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
     1. [Alta Dam Exposition](#alta-dam-exposition)
 1. [**Macroscopia**](#macroscopia)
