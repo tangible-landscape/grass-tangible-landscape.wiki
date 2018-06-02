@@ -27,18 +27,20 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [NCSU Libraries Coffee and Viz](#ncsu-libraries-coffee-and-viz)
     2. [Bald Head Island Conservancy](#bald-head-island-conservancy)
     3. [NCSU Geospatial Modeling and Analysis Course](#ncsu-geospatial-modeling-and-analysis-course)
-2. [**Institute of Geography at Pavol Jozef Šafárik University in Košice**](#institute-of-geography-at-pavol-jozef-safarik-university-in-kosice)
-    1. [Krajina na dotyk](#krajina-na-dotyk)
-3. [**University of Brawijaya, Malang, East Java, Indonesia**](#university-of-brawijaya-malang-east-java-indonesia)
-    1. [Tangible Landscape for Predicting Landscape Changes](#tangible-landscape-for-predicting-landscape-changes)
-4. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
+1. [*National Geospatial Intelligence Agency**](#national-geospatial-intelligence-agency)
+1. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
-5. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
+1. [**Palacký University Olomouc**](#palacky-university-olomouc)
+1. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
     1. [Alta Dam Exposition](#alta-dam-exposition)
-6. [**Centro Regional de Geomática**](#centro-regional-de-geomática)
-7. [**Palacký University Olomouc**](#palacky-university-olomouc)
-8. [****](#)
-9. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
+1. [**Macroscopia**](#macroscopia)
+1. [**Centro Regional de Geomática**](#centro-regional-de-geomática)
+1. [**UGA Center for Geospatial Research**](#uga-center-for-geospatial-research)
+1. [**Institute of Geography at Pavol Jozef Šafárik University in Košice**](#institute-of-geography-at-pavol-jozef-safarik-university-in-kosice)
+    1. [Krajina na dotyk](#krajina-na-dotyk)
+1. [**University of Brawijaya, Malang, East Java, Indonesia**](#university-of-brawijaya-malang-east-java-indonesia)
+    1. [Tangible Landscape for Predicting Landscape Changes](#tangible-landscape-for-predicting-landscape-changes)
+1. [**LSU Open Source Geospatial Laboratory**](#lsu-open-source-geospatial-laboratory)
     1. [Serious Games for Jean Lafitte](#serious-games-for-jean-lafitte)
 ---
 
@@ -88,6 +90,101 @@ Raspberry Pi Setup        |  Coastal Game
 
 ---
 
+## National Geospatial Intelligence Agency
+
+* **Institution:** National Geospatial Intelligence Agency
+* **Department:** InnoVision Directorate
+* **Location:** Fort Belvoir, Virginia, USA
+* **Team:** Vincent Gaines
+* **Date:** January, 2016
+* **Latitude and longitude:** 38.75344, -77.19690
+
+---
+
+## St Johns College Geography Department with Kartoza
+
+* **Name:** St Johns College Geography Department with Kartoza
+* **Institution:** St Johns College
+* **Department:** Geography
+* **Team:** Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, and Peter Henning
+* **Website:** http://stjohnscollege.co.za/ and http://kartoza.com
+* **Date:** 8 Oct 2016
+* **Latitude and longitude:** -26.17749, 28.05655
+
+### St Johns Tangible Landscape
+
+* **Location:** St Johns College, Johannesburg, South Africa
+* **Date:** 8 Oct 2016
+* **Application:** Tangible Landscape as a teaching resource
+* **Setup:** 'Standard' TL setup as per available docs
+* **Description:** The school geography department will use it to teach concepts in geography and demonstrate the use of GIS in the classroom
+
+![Setting up](img/community/SJC_setting_up.jpg "Setting up")
+
+---
+
+## Palacký University Olomouc
+
+* **Institution:** Palacký University Olomouc
+* **Department:** Geoinformatics
+* **Location:** Olomouc, Czech Republic
+* **Team:** Vit Vozenilek et al.
+* **Date:** October, 2016
+* **Website**: http://www.geoinformatics.upol.cz/
+* **Latitude and longitude:** 49.595642, 17.260359
+
+---
+
+## Norwegian Water Resources and Energy Directorate
+
+* **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
+* **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
+* **Department:** Hydrological department, GIS Section
+* **Team:** Ortega Mora Rengifo Zenon
+* **Date:** Spring, 2017
+* **Website**: https://www.nve.no/english/
+* **Latitude and longitude:** 59.9295957, 10.7078504
+
+### Alta Dam Exposition
+![Alta Dam Model](img/community/nve_tl_alta_2.jpg)
+
+---
+
+## Macroscopia
+
+* **Name:** Macroscopia
+* ** Location:** Johannesburg, South Africa
+* **Team:** Simon Chambert
+* **Date:** August, 2017
+* **Website**: http://www.macroscopia.com/
+* **Latitude and longitude:** -26.195246, 28.034088
+
+---
+
+## Centro Regional de Geomática
+
+* **Name:** Centro Regional de Geomática
+* **Institution:** Universidad Autónoma de Entre Ríos
+* **Department:** Facultad de Ciencia y Tecnología
+* **Team:** Fernando Tentor, Walter Sione, Pablo Aceñolaza, Pamela Zamboni, Francisco Maldonado, Francisco Viva Mayer, Estela Rodriguez, Ricardo Castro Diaz, and Fernando Bourdignon
+* **Date:** August 31, 2017
+* **Website**: https://ceregeo.org/
+* **Latitude and longitude:** -32.062280, -60.643923
+
+---
+
+## UGA Center for Geospatial Research
+
+* **Name:** Center for Geospatial Research
+* **Institution:** University of Georgia
+* **Department:** Department of Geography
+* ** Location:** Athens, Georgia, USA
+* **Team:** Dr. Sergio Bernardes
+* **Date:** September, 2017
+* **Website**: http://www.crms.uga.edu/wordpress
+* **Latitude and longitude:** 33.94859, -83.37508
+---
+
 ## Institute of Geography at Pavol Jozef Šafárik University in Košice
 
 * **Name:** Institute of Geography
@@ -133,66 +230,6 @@ studying the predicted spread of fire in tropical forests
 
 ---
 
-## St Johns College Geography Department with Kartoza
-
-* **Name:** St Johns College Geography Department with Kartoza
-* **Institution:** St Johns College
-* **Department:** Geography
-* **Team:** Bridget Fleming, Gavin Fleming, Sam Jones, Matthew Jones, and Peter Henning
-* **Website:** http://stjohnscollege.co.za/ and http://kartoza.com
-* **Date:** 8 Oct 2016
-* **Latitude and longitude:** -26.17749,28.05655
-
-### St Johns Tangible Landscape
-
-* **Location:** St Johns College, Johannesburg, South Africa
-* **Date:** 8 Oct 2016
-* **Application:** Tangible Landscape as a teaching resource
-* **Setup:** 'Standard' TL setup as per available docs
-* **Description:** The school geography department will use it to teach concepts in geography and demonstrate the use of GIS in the classroom
-
-![Setting up](img/community/SJC_setting_up.jpg "Setting up")
-
----
-
-## Norwegian Water Resources and Energy Directorate
-
-* **Name:** FUDT (Fysisk brukergrensesnitt for dynamisk utforming av digitale Terrengmodeller)
-* **Institution:** The Norwegian Water Resources and Energy Directorate (NVE)
-* **Department:** Hydrological department, GIS Section
-* **Team:** Ortega Mora Rengifo Zenon
-* **Date:** Spring, 2017
-* **Website**: https://www.nve.no/english/
-* **Latitude and longitude:** 59.9295957,10.7078504
-
-### Alta Dam Exposition
-![Alta Dam Model](img/community/nve_tl_alta_2.jpg)
-
----
-
-## Centro Regional de Geomática
-
-* **Name:** Centro Regional de Geomática
-* **Institution:** Universidad Autónoma de Entre Ríos
-* **Department:** Facultad de Ciencia y Tecnología
-* **Team:** Fernando Tentor, Walter Sione, Pablo Aceñolaza, Pamela Zamboni, Francisco Maldonado, Francisco Viva Mayer, Estela Rodriguez, Ricardo Castro Diaz, and Fernando Bourdignon
-* **Date:** August 31, 2017
-* **Website**: https://ceregeo.org/
-* **Latitude and longitude:** -32.062280,-60.643923
-
----
-
-## Palacký University Olomouc
-
-* **Institution:** Palacký University Olomouc, Olomouc, Czech Republic
-* **Department:** Geoinformatics
-* **Team:** Vit Vozenilek et al.
-* **Date:** October, 2016
-* **Website**: http://www.geoinformatics.upol.cz/
-* **Latitude and longitude:** 49.595642,17.260359
-
----
-
 ## LSU Open Source Geospatial Laboratory
 
 * **Institution:** Louisiana State University
@@ -205,7 +242,7 @@ studying the predicted spread of fire in tropical forests
 ### Serious Games for Jean Lafitte
 
 * **Location:** College of Art and Design, LSU, Baton Rouge, LA, USA
-* **Date:** April 27, 2016
+* **Date:** April 27, 2018
 * **Application:** [Stormwater game](https://photos.app.goo.gl/jlFrmngbN2VIcp702)
 * **Application:** [Levee game](https://photos.app.goo.gl/aj6ECB2rx8CFMHo39)
 * **Project website:** [participatory-design-studio](https://github.com/baharmon/participatory-design-studio)
