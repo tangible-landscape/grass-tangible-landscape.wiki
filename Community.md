@@ -35,7 +35,10 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
 5. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
     1. [Alta Dam Exposition](#alta-dam-exposition)
-6. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
+6. [**Centro Regional de Geomática**](#centro-regional-de-geomática)
+7. [**Palacký University Olomouc**](#palacky-university-olomouc)
+8. [****](#)
+9. [**LSU Landscape Architecture**](#lsu-landscape-architecture)
     1. [Serious Games for Jean Lafitte](#serious-games-for-jean-lafitte)
 ---
 
@@ -167,7 +170,30 @@ studying the predicted spread of fire in tropical forests
 
 ---
 
-## LSU Landscape Architecture
+## Centro Regional de Geomática
+
+* **Name:** Centro Regional de Geomática
+* **Institution:** Universidad Autónoma de Entre Ríos
+* **Department:** Facultad de Ciencia y Tecnología
+* **Team:** Fernando Tentor, Walter Sione, Pablo Aceñolaza, Pamela Zamboni, Francisco Maldonado, Francisco Viva Mayer, Estela Rodriguez, Ricardo Castro Diaz, and Fernando Bourdignon
+* **Date:** August 31, 2017
+* **Website**: https://ceregeo.org/
+* **Latitude and longitude:** -32.062280,-60.643923
+
+---
+
+## Palacký University Olomouc
+
+* **Institution:** Palacký University Olomouc, Olomouc, Czech Republic
+* **Department:** Geoinformatics
+* **Team:** Vit Vozenilek et al.
+* **Date:** October, 2016
+* **Website**: http://www.geoinformatics.upol.cz/
+* **Latitude and longitude:** 49.595642,17.260359
+
+---
+
+## LSU Open Source Geospatial Laboratory
 
 * **Institution:** Louisiana State University
 * **Department:** Robert Reich School of Landscape Architecture
