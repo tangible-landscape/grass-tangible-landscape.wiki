@@ -233,7 +233,7 @@ studying the predicted spread of fire in tropical forests
 ## LSU Open Source Geospatial Laboratory
 
 * **Institution:** Louisiana State University
-* **Department:** Robert Reich School of Landscape Architecture
+* **Department:** [Robert Reich School of Landscape Architecture](http://design.lsu.edu/landscape-architecture/)
 * **Team:** Brendan Harmon
 * **Date:** December, 2017
 * **Latitude and longitude:** 30.411775, -91.180909
@@ -246,6 +246,7 @@ studying the predicted spread of fire in tropical forests
 * **Application:** [Stormwater game](https://photos.app.goo.gl/jlFrmngbN2VIcp702)
 * **Application:** [Levee game](https://photos.app.goo.gl/aj6ECB2rx8CFMHo39)
 * **Project website:** [participatory-design-studio](https://github.com/baharmon/participatory-design-studio)
+* **News story:** [Using Games to Explore Coastal Change](http://design.lsu.edu/using-games-to-explore-coastal-change/)
 
 Stormwater Design | Stormwater Viz
 :-------------------------:|:-------------------------:
