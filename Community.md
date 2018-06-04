@@ -42,6 +42,8 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [Tangible Landscape for Predicting Landscape Changes](#tangible-landscape-for-predicting-landscape-changes)
 1. [**LSU Open Source Geospatial Laboratory**](#lsu-open-source-geospatial-laboratory)
     1. [Serious Games for Jean Lafitte](#serious-games-for-jean-lafitte)
+1. [**USDA-ARS Pasture Systems and Watershed Management Research Unit**](#usda-ars-pasture-systems-and-watershed-management-research-unit)
+
 ---
 
 ## NCSU GeoForAll Lab
@@ -255,6 +257,17 @@ Stormwater Design | Stormwater Viz
 Levee Building | Flood Simulation
 :-------------------------:|:-------------------------:
 ![Flood 1](img/community/flood_game_6.jpg)  |  ![Flood 2](img/community/flood_game_11.jpg)
+
+---
+
+## USDA-ARS Pasture Systems and Watershed Management Research Unit
+
+* **Institution:** US Department of Agriculture
+* **Department:** Agricultural Research Service
+* **Location:** University Park, Pennsylvania, USA
+* **Team:** Sarah Goslee and Jeff Gonet
+* **Date:** June, 2018
+* **Latitude and longitude:** 40.8033, -77.8619
 
 ---
 
