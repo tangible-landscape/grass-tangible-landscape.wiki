@@ -180,7 +180,7 @@ Raspberry Pi Setup        |  Coastal Game
 * **Name:** Center for Geospatial Research
 * **Institution:** University of Georgia
 * **Department:** Department of Geography
-* ** Location:** Athens, Georgia, USA
+* **Location:** Athens, Georgia, USA
 * **Team:** Dr. Sergio Bernardes
 * **Date:** September, 2017
 * **Website**: http://www.crms.uga.edu/wordpress
