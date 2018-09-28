@@ -155,7 +155,7 @@ Raspberry Pi Setup        |  Coastal Game
 ## Macroscopia
 
 * **Name:** Macroscopia
-* ** Location:** Johannesburg, South Africa
+* **Location:** Johannesburg, South Africa
 * **Team:** Simon Chambert
 * **Date:** August, 2017
 * **Website**: http://www.macroscopia.com/
