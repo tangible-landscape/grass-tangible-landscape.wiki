@@ -187,3 +187,7 @@ and change it to:
     xserver-command=X -s 0 -dpms
 
 We removed `#` at the beginning to active the line and set the parameters which disable screen and power saving features. Use `Ctrl+X` followed by `Y` and `Enter` to save the file.
+
+Coastal Game | Animation Setup
+|:----------:|:----------------:|
+![bhic coastal game](img/community/bhic_coastal_game.jpg "BHIC Coastal Game Setup") | ![bhic rpi](img/community/bhic_rpi.jpg "BHIC Animation Setup")
