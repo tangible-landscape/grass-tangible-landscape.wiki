@@ -183,7 +183,7 @@ Raspberry Pi Setup        |  Coastal Game
 * **Location:** Athens, Georgia, USA
 * **Team:** Dr. Sergio Bernardes
 * **Date:** September, 2017
-* **Website**: http://www.crms.uga.edu/wordpress
+* **Website**: http://cgr.uga.edu
 * **Latitude and longitude:** 33.94859, -83.37508
 ---
 
