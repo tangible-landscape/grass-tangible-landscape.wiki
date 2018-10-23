@@ -150,6 +150,8 @@ Raspberry Pi Setup        |  Coastal Game
 ### Alta Dam Exposition
 ![Alta Dam Model](img/community/nve_tl_alta_2.jpg)
 
+### Alta Dam Exposition at Norges Energidager (Energy days), 2018
+![Alta Dam Model](img/community/nve_tl_alta_3.jpg)
 ---
 
 ## Macroscopia
