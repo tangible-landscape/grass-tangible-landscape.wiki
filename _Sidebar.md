@@ -1,11 +1,23 @@
-[[Community]]
+Getting started
+* [[Software installation]]
+* [[Setup]]
+* [[Preparing a simple sand model]]
+* [[Calibration]]
+* [[Putting it all together]]
 
-Building the system
-  * [[Parts]]
-  * [[Setup]]
-  * [Software installation](https://github.com/tangible-landscape/grass-tangible-landscape/blob/master/README.md)
-  * [[Calibration]]
+Tangible Landscape plugin manual
+* [[Tangible Landscape plugin: Scanning]]
+* [[Tangible Landscape plugin: Output]]
+* [[Tangible Landscape plugin: Analyses]]
 
-[[Model making]]
+Advanced features
+* [[Running analyses and developing workflows]]
+* [[Working with Activities]]
 
-[[Using the system]]
+Resources
+* [[Troubleshooting]]
+* [[Parts]]
+* [[Data sources]]
+* [[DEM preparation]]
+* [[Model making]]
+* [[Community]]
