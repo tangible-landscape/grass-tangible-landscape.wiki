@@ -1,32 +1,30 @@
-See list of deployed setups at our [[Community]] page and add your own.
 
-Build your own Tangible Landscape system:
-* [[Parts]]
+# Getting started
+* [[Software installation]]
 * [[Setup]]
-* [Software installation instructions](https://github.com/tangible-landscape/grass-tangible-landscape/blob/master/README.md) (in the README file)
+* [[Preparing a simple sand model]]
 * [[Calibration]]
+* [[Putting it all together]]
 
+# Tangible Landscape plugin manual
+* [[Tangible Landscape plugin: Scanning]]
+* [[Tangible Landscape plugin: Output]]
+* [[Tangible Landscape plugin: Analyses]]
 
-User guide:
-* [[Using the system]]
-* Tangible Landscape plugin
-  * [[Tangible Landscape plugin: Scanning]]
-  * [[Tangible Landscape plugin: Output]]
-  * [[Tangible Landscape plugin: Analyses]]
+# Advanced features
 * [[Running analyses and developing workflows]]
 * [[Working with Activities]]
-* [[Troubleshooting]]
 
-Data preparation:
+# Resources
+* [[Troubleshooting]]
+* [[Parts]]
 * [[Data sources]]
 * [[DEM preparation]]
-
-Making models:
 * [[Model making]]
+* [[Community]]
 
-Notes for specific setups:
+# Old
+* [[Using the system]]
 * [[Coastal game]]
 * [[GAPS]]
-
-Historical pages:
 * [[Technical notes]]

@@ -70,5 +70,3 @@ def run_myanalysis(scanned_elev, env, **kwargs):
     env2 = get_environment(raster=scanned_elev, res=10) # use parameters from g.region --h
     gscript.run_command(..., env=env2)
 ```
-
-

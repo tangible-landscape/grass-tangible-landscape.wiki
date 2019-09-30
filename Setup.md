@@ -57,8 +57,8 @@ or a window.
 ![Stands with legs aligned](img/setup/stands_and_legs.jpg "Aligned legs of projector and sensor stands")
 ![Arm end with a cover](img/setup/arm_end_cover.jpg "Covered ends of the arms")
 
-For customizing the plates and arms go to: 
-[Customizing the plates and arms](#customizing-the-plates-and-arms) 
+For customizing the plates and arms go to:
+[Customizing the plates and arms](#customizing-the-plates-and-arms)
 
 ## Sensor
 
@@ -75,6 +75,7 @@ it can see the whole model and it is somewhere between closer edge of
 the model and the middle of the model. To position the Kinect sensor,
 you can use the test application which comes with libfreekinect2 library
 which will show what Kinect can see.
+Review section [Kinect resolution and height above model](Technical-notes#kinect-resolution-and-height-above-model).
 
 Leveling the sensor may avoid the need for calibrating when the table
 is leveled as well. Skipping calibration may in turn enable you to move

@@ -1,70 +1,30 @@
+# Calibration
+To properly calibrate, we first make sure the sensor and projector are aligned and the model is in their field of view.
+Then we perform the software calibration.
 
-## Position of projector and scanner
-To get approximate height of Kinect above the table, review section [Kinect resolution and height above model](#kinect-resolution-and-height-above-model).
+## Aligning sensor, projector and model
+1. Make sure the projector is horizontally aligned (e.g. use a level). Use keystone correction if necessary to fix any tilting
+of the projector.
+2. Project any application window on the table, and place the rectangular model so that it aligns with the projection.
+3. Run _Protonect_ program, which shows what Kinect sees. The program comes with libfreenect2 library and if you used the install script,
+should be available from libfreenect2/build/bin/Protonect, so for example run from terminal:
 
-The following steps assume a model on a base is available.
+       ./tangiblelandscape/libfreenect2-0.2.0/build/bin/Protonect
 
-### Setup
-You need to level the scanner in both directions.
-You can use level to get it approximately right, the rest can be done through software calibration.
-Note that we are assuming that the table and the model on it are leveled.
+    Now move the model to a place where the sensor can see the entire model and the projector can project on the entire model.
 
-![Aligned stands](img/calib/aligned_stands.jpg "Aligned stands")
+4. Adjust the sensor. If it's tilted, use a level to correct, however it doesn't have to be highly accurate, the system will correct for tilting. Check if it is rotated (meaning not parallel to projection), fix the rotation. If the rotation is not easy to fix due to the way the sensor is mounted, the rotation can be corrected manually in Tangible Landscape plugin (see rotation in  [[Tangible Landscape plugin: Scanning]]).
+
 
 ## Software calibration
-There are 2 calibration phases. Before the first calibration phase, it is important to keep Kinect running for approximately 10 minutes to warm it up, because during this time the measurement is not stable. Press the main Start button and wait. Then stop scanning (using Stop button) and start the calibration. Calibration itself launches the scanning, so scanning must be off before that.
+1. Before the first calibration phase, it is important to keep the sensor running for approximately 5 minutes to warm it up, because during this time the measurement is not stable. Todo that press the main Start button in Tangible Landscape plugin and wait. Then stop scanning (using Stop button) and start the calibration. Calibration itself launches the scanning, so scanning must be off before that.
 
-__Calibration 1:__ The first phase of calibration procedure estimates the distance between the scanner and the table, and estimates how the scanner is tilted (the scanner axis should be completely perpendicular to the table, but often isn't). *It is important to remove things including the model from the table before calibration.* Then press Calibration 1 and wait couple seconds. Then, Trim vertically, B field should be automatically adjusted and rotation matrix describing the tilting correction is saved into user settings.
+2. There are 2 calibration phases. The __first phase__ of calibration procedure estimates the distance between the scanner and the table, and estimates how the scanner is tilted (the scanner axis should be completely perpendicular to the table, but often isn't). *It is important to remove things including the model from the table before calibration.* Then press _Calibration 1_ and wait couple seconds. Then, the Tangible Landscape plugin's _Trim vertically_, _B_ field should be automatically adjusted and rotation matrix describing the tilting correction is saved into user settings.
 
-__Calibration 2:__ The second phase of calibration procedure is used when we need to find the boundaries of the physical model. (If you don't have a physical model, you have to adjust the values manually based on the region you would like to capture in the scan.)
-Put the model on the table and align it with the projector's projection. It detects the model boundaries, so it is important to keep the surroundings of the model clear. Then press Calibration 2 and wait couple seconds. After that, the Trim horizontally, N, S, E, W fields are adjusted.
+3. __The second phase__ of calibration procedure is used when we need to find the boundaries of the physical model.
+Put the model on the table and align it with the projector's projection. It detects the model boundaries, so it is important to keep the surroundings of the model clear. Then press _Calibration 2_ and wait couple seconds. After that, the _Trim horizontally, N, S, E, W_ fields are adjusted.
+
+   ![](img/calib/extraction.png)
 
 Note: the _Trim vertically_ and _Trim horizontaly_ can be adjusted manually in case the calibration fails for some reason.
-
-## Setting values in Tangible Landscape dialog
-
-See [[Tangible Landscape plugin: Scanning]]
-* Have the model on the table.
-  * If you don't have a model, build one from sand. Note that if you are
-   using Kinetic sand, you should to make if fluffy before you start
-   building the model. At the beggining, you don't need to actually build
-   the model of a landscape, it is enough to have something with
-   approximate size and height of the desired model.
-* Set your reference DEM raster in the `Scanning` tab in the
-   *Tangible Landscape* dialog ( [[Tangible Landscape plugin: Scanning]]).
-  * If you are building the model from sand, add also contours, see [[Tangible Landscape plugin: Analyses]].
-* Move and resize the Map Display window to fit the model.
-* Press _Start_ button to start scanning. You should see something like this in the terminal:
-```
-[Info] [Freenect2Impl] enumerating devices...
-[Info] [Freenect2Impl] 7 usb devices connected
-[Info] [Freenect2Impl] found valid Kinect v2 @2:8 with serial 509076142542
-[Info] [Freenect2Impl] found 1 devices
-creating OpenGL processor
-[Info] [Freenect2DeviceImpl] opening...
-[Info] [Freenect2DeviceImpl] transfer pool sizes rgb: 20*16384 ir: 60*8*33792
-[Info] [Freenect2DeviceImpl] opened
-[Info] [Freenect2DeviceImpl] starting...
-[Info] [Freenect2DeviceImpl] submitting rgb transfers...
-[Info] [Freenect2DeviceImpl] submitting depth transfers...
-[Info] [Freenect2DeviceImpl] started
-[Info] [DepthPacketStreamParser] 1 packets were lost
-running
-[Info] [OpenGLDepthPacketProcessor] avg. time: 4.49882ms -> ~222.28Hz
-```
-* Click on the icon of an eye in *Output* tab next to the *Name of scanned raster*,  see [[Tangible Landscape plugin: Output]]. That will add `scan` layer in the Layer Manager, so that you can see what is scanned. Do the same for the contours in [[Tangible Landscape plugin: Analyses]].
-
-
-### Kinect resolution and height above model
-Kinect v2 resolution is 512 x 424 points and its resolution is 70.6 x 60 degrees.
-Given the height _h_ above the model, we can compute the distance _a_ between two scanned points:
-
-    a = h * tan((70.6/512)*pi/180)
-
-So for example for height 0.7 m above the model, the resolution is 1.7 mm. In Tangible Landscape plugin, we usually use 2 or 3 mm. If we want to keep resulting raster resolution higher than the Kinect resolution supports, we can switch on interpolation instead of binning (in the main scanning tab). Interpolation will avoid white (no data) pixels, but scanning cycle takes little longer.
-
- Given the size of our model _s_, we can compute the ideal height _h_ above the model to achieve best resolution (utilizing the full resolution):
-
-   h = max(0.5, s / (2 * tan (35*pi/180)))
-
-where the 0.5 is distance in meters, which is the minimum for scanning.
+See also the explanation of what the calibration values are in [[Tangible Landscape plugin: Scanning]].

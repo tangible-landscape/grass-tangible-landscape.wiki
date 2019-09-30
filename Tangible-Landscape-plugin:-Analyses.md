@@ -5,7 +5,7 @@ This is the description and explanation of tab Analyses of the Tangible Landscap
 
 ### Topographic analyses
 This is a fast way to compute contours from your scan without touching any Python code.
-When you specify name of the contour vector map and the interval, Tangible Landscape will automatically compute [contours](https://grass.osgeo.org/grass72/manuals/r.contour.html).
+When you specify name of the contour vector map and the interval, Tangible Landscape will automatically compute [contours](https://grass.osgeo.org/grass78/manuals/r.contour.html).
 The interval units depend on the units your current GRASS  Location is using.
 The suitable interval can be estimated by inspecting the metadata of the scanned raster, either by _right click on the scanned raster - Metadata_ in Layer Manager, search for _min_ and _max_ values. Or by running this in console (assuming your scanned raster has the name _scan_):
 
@@ -61,4 +61,3 @@ def run_colors(scanned_color, env)
                              compactness=2, threshold=0.3, minsize=10,
                              useSuperPixels=True, env=env)
 ```
-
