@@ -22,9 +22,3 @@
 * [[DEM preparation]]
 * [[Model making]]
 * [[Community]]
-
-# Old
-* [[Using the system]]
-* [[Coastal game]]
-* [[GAPS]]
-* [[Technical notes]]
