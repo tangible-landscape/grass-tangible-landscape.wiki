@@ -16,7 +16,6 @@ We don't provide installation instructions for other platforms, but we welcome c
 
 
 ## Installation using install script:
-----------------------------------
 This option is available only for Ubuntu 18.04, for other distributions please modify the script accordingly.
 
 

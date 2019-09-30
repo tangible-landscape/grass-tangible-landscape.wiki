@@ -5,7 +5,7 @@ To start simply, we will show how to prepare a simple model for our first Tangib
 1. Prepare a box such as the one on the picture. Smaller size is better to start with,
  in our example we have 0.3 x 0.4 m (12 x 16 inch) sized box.
 
-2. You will need at least 5kg (11 pounds) of [kinetic sand](Parts#Models), but more is better.
+2. You will need at least 5kg (11 pounds) of [kinetic sand](Parts#models), but more is better.
 
 3. Now we need to make some GIS preparations so that Tangible Landscape knows how to properly georeference
    the model. There are more ways to do this, we will show one example.
@@ -34,6 +34,6 @@ Use Python tab in Layer Manager to compute it (paste line by line):
        scale = (grass.region()['e'] - grass.region()['w']) / model_size
        diff = (grass.raster_info('dem')['max'] - grass.raster_info('dem')['min']) / scale
 
-  The resulting diff is in meters, in our case it's around 15 mm. We will vertically exaggerate the model 2x, so the difference between the lowest and highest point on the model should be 3 cm.
+   The resulting diff is in meters, in our case it's around 15 mm. We will vertically exaggerate the model 2x, so the difference between the lowest and highest point on the model should be 3 cm.
 
 10. Finally try to build up your model based on the projection. For more automated ways to build models, see [[Model making]].
