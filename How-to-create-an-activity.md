@@ -1,3 +1,4 @@
+![Trail](img/activities/cva0.jpg "Trail")
 # How to create an activity
 
 In this tutorial we will create a Tangible Landscape activity
