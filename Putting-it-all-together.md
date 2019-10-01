@@ -7,7 +7,7 @@ We assume we calibrated Tangible Landscape setup with a model and now we want to
 2. Press _Start_ button at the very top.
 3. In _Output_ tab, click at the ![](img/plugin/eye.png) button, which adds the scanned DEM in the Map Display.
    The raster should be slightly changing with each new scan.
-4. Adjust any scanning parameters for optimal DEM, such as resolution, interpolation, smoothness or number of scans.
+4. Adjust any scanning parameters for optimal DEM, such as resolution, interpolation, smoothness or number of scans, see [some common issues and how to resolve them](Troubleshooting#various-dem-reconstruction-issues)).
    The settings have impact on the speed, for reference, see [[Tangible Landscape plugin: Scanning]].
 5. To add contours, _Pause_ scanning and in tab _Analyses_ enter the name for the contour vector map and the desired contour interval.
    _Resume_ scanning and press the associated ![](img/plugin/eye.png) button to display the contours.
