@@ -13,8 +13,8 @@
 
 # Advanced features
 * [[Running analyses and developing workflows]]
-* [[Working with Activities]]
-* [Tutorial for activities](How-to-create-an-activity)
+  * [Activities: overview](Working-with-Activities)
+  * [Tutorial for activities](How-to-create-an-activity)
 
 # Resources
 * [[Troubleshooting]]
