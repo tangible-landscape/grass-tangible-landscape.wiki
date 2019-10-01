@@ -152,27 +152,27 @@ Then we generate points along the trail with v.to.points and use these points to
 
 ```python
 def run_trail_analysis(scanned_elev, env, **kwargs):
-  elevation = 'scan_saved'
-  # contours for visualization
-  gs.run_command('r.contour', input=elevation, output='scanned_contours', step=3, flags='t', env=env)
-  # get point coordinates
-  data = gs.read_command('v.out.ascii', input='change', type='point', format='point').strip().split()
-  points = [point.split('|')[:2] for point in data]
-  if len(points) == 2:
-      # compute slope
-      gs.run_command('r.slope.aspect', elevation=elevation, slope='slope', env=env)
-      # compute cumulative cost layer
-      gs.run_command('r.cost', input='slope', output='cost', start_coordinates=points[0],
-                     outdir='outdir', flags='k', env=env)
-      # compute Least Cost path between the 2 points
-      gs.run_command('r.drain', input='cost', output='drain', direction='outdir',
-                     drain='trail', flags='d', start_coordinates=points[1], env=env)
-      # create points along a line
-      gs.run_command('v.to.points', input='trail', output='points', dmax='5', flags='pr', env=env)
-      # compute cumulative viewshed based on the points along the trail
-      gs.run_command('r.viewshed.cva', input=elevation, vector='points', output='cva', env=env)
-      # set color ramp for cumulative viewshed
-      gs.run_command('r.colors', map='cva', color='magma', env=env)
+    elevation = 'scan_saved'
+    # contours for visualization
+    gs.run_command('r.contour', input=elevation, output='scanned_contours', step=3, flags='t', env=env)
+    # get point coordinates
+    data = gs.read_command('v.out.ascii', input='change', type='point', format='point').strip().split()
+    points = [point.split('|')[:2] for point in data]
+    if len(points) == 2:
+        # compute slope
+        gs.run_command('r.slope.aspect', elevation=elevation, slope='slope', env=env)
+        # compute cumulative cost layer
+        gs.run_command('r.cost', input='slope', output='cost', start_coordinates=points[0],
+                       outdir='outdir', flags='k', env=env)
+        # compute Least Cost path between the 2 points
+        gs.run_command('r.drain', input='cost', output='drain', direction='outdir',
+                       drain='trail', flags='d', start_coordinates=points[1], env=env)
+        # create points along a line
+        gs.run_command('v.to.points', input='trail', output='points', dmax='5', flags='pr', env=env)
+        # compute cumulative viewshed based on the points along the trail
+        gs.run_command('r.viewshed.cva', input=elevation, vector='points', output='cva', env=env)
+        # set color ramp for cumulative viewshed
+        gs.run_command('r.colors', map='cva', color='magma', env=env)
 ```
 
 Now add _cva_ raster to the layers:
