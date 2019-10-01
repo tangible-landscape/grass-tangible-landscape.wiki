@@ -183,3 +183,12 @@ Now add _cva_ raster to the layers:
         ["d.vect", "map=trail", width=6]
       ],
 ```
+Examples:
+
+![Cumulative viewshed 2](img/activities/cva2.jpg "Cumulative viewshed 2")
+![Cumulative viewshed 1](img/activities/cva1.jpg "Cumulative viewshed 1")
+
+To change the topography, stop activity, remove markers, change topography and start activity again.
+
+
+![Cumulative viewshed 3](img/activities/cva3.jpg "Cumulative viewshed 3")
