@@ -41,4 +41,5 @@ Use Python tab in Layer Manager to compute it (paste line by line):
    The resulting diff is in meters, in our case it's around 15 mm. We will vertically exaggerate the model 2x, so the difference between the lowest and highest point on the model should be 3 cm.
 
 10. Finally try to build up your model based on the projection. For more automated ways to build models, see [[Model making]].
+
  ![Model of our DEM](img/models/simple_box_model.jpg "Model of our DEM")
