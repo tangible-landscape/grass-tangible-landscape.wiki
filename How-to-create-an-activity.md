@@ -180,6 +180,6 @@ Now add _cva_ raster to the layers:
       "layers": [
         ["d.rast", "map=cva"],
         ["d.vect", "map=scanned_contours", "color=255:238:185"],
-        ["d.vect", "map=trail", width=6]
+        ["d.vect", "map=trail", "width=6"]
       ],
 ```
