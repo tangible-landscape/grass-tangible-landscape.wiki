@@ -12,7 +12,8 @@ Tangible Landscape plugin manual
 
 Advanced features
 * [[Running analyses and developing workflows]]
-* [[Working with Activities]]
+  * [Activities: overview](Working-with-Activities)
+  * [Tutorial for activities](How-to-create-an-activity)
 
 Resources
 * [[Troubleshooting]]
