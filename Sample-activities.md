@@ -9,7 +9,7 @@ When you open Tangible Landscape plugin, go to tab _Activities_ and browse to
 At this point we assume Tangible Landscape is already setup with a model and working.
 _Note: the activities assume there is reference DEM called `dem`. If not, rename your DEM, or change the name in the `config.json` file._
 
-Start scanning and then start the first activity. Layers should be loaded and you should be able to see the projected layers.  When you want to stop it, press _Stop activity_ and switch to the next one. If _Calibrate button_ is present, press it and wait - this scans a raster used for processing later (for trails activity).
+Start scanning and then start the first activity. Layers should be loaded and you should be able to see the projected layers.  When you want to stop it, press _Stop activity_ and switch to the next one. Wait couple seconds before the next activity to finish processing. If _Calibrate button_ is present, press it and wait - this scans a raster used for processing later (for trails activity).
 
 
 
