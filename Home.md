@@ -12,10 +12,10 @@
 * [[Tangible Landscape plugin: Analyses]]
 
 # Advanced features
-* [[Running analyses and developing workflows]]
-  * [Activities: overview](Working-with-Activities)
-  * [Example activities](Sample-activities)
-  * [Tutorial for activities](How-to-create-an-activity)
+* [Tangible Landscape Activities: overview](Working-with-Activities)
+    * [Examples to try](Sample-activities)
+    * [Tutorial](How-to-create-an-activity)
+    * [Developing Python activities](Running-analyses-and-developing-workflows)
 
 # Resources
 * [[Troubleshooting]]
