@@ -11,7 +11,7 @@ _Note: the activities assume there is reference DEM called `dem`. If not, rename
 
 Start scanning and then start the first activity. Layers should be loaded and you should be able to see the projected layers.  When you want to stop it, press _Stop activity_ and switch to the next one. Wait couple seconds before the next activity to finish processing. If _Calibrate button_ is present, press it and wait - this scans a raster used for processing later (for trails activity).
 
-
+The set of activities include the following geospatial analysis and can be run with any model (as long as raster `dem` is present). Upon loading each activity for the first time, GRASS GIS will complain because some of the layers won't exist, but that resolves after couple seconds.
 
 ## Topography (DEM + contours)
 ![Contours and DEM](img/activities/contours.jpg "Contours and DEM")
