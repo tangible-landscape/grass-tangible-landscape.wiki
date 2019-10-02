@@ -1,9 +1,9 @@
 Getting started
-* [[Software installation]]
-* [[Setup]]
-* [[Preparing a simple sand model]]
-* [[Calibration]]
-* [[Putting it all together]]
+1. [[Software installation]]
+2. [[Setup]]
+3. [[Preparing a simple sand model]]
+4. [[Calibration]]
+5. [[Putting it all together]]
 
 Tangible Landscape plugin manual
 * [[Tangible Landscape plugin: Scanning]]
