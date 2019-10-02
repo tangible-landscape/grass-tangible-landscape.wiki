@@ -5,8 +5,7 @@ There are currently 2 ways to specify Python workflows.
 1. In _Analyses_ tab, provide a Python file with workflows
 2. In _Activites_ tab provide JSON configuration file and Python files.
 
-This page will talk about the first option. The second type is useful for more advanced applications and supports easy switching between different tasks, for automatic loading of GIS layers, and setting up an experiment. More info on that one TBD.
-
+This page is about how the Python workflows work (for either case).
 
 ### GRASS GIS Python API
 Check the following links for learning how to use the API:
