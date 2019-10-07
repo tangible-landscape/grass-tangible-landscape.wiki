@@ -24,9 +24,9 @@ This option is available only for Ubuntu 18.04, for other distributions please m
        mkdir tangiblelandscape
        cd tangiblelandscape
 
-2. Download [install.sh](https://raw.githubusercontent.com/tangible-landscape/grass-tangible-landscape/master/install.sh) to that folder and run it:
+2. Download [install script](https://raw.githubusercontent.com/tangible-landscape/tangible-landscape-install/master/install_Ubuntu-18.04.sh) to that folder (check [this repo for other Ubuntu versions](https://github.com/tangible-landscape/tangible-landscape-install)) and run it:
 
-       sh install.sh
+       sh install_Ubuntu-18.04.sh
 
     It will ask you for administrator password. You need to be online to download all dependencies. After finishing the process, log out and log in (otherwise Kinect won't work).
 
