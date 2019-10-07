@@ -1,6 +1,16 @@
 This page assumes one interactive setup. The items are an example
 setup. Replace, add, or remove any parts as you feel appropriate.
 
+## Terminology and sizes of lighting equipment
+
+The following terminology and sizes is what is usually used by the manufactures:
+
+* C-stand (Century stand) is a vertical pole or sometimes whole stand with adjustable height.
+* Turtle base is a 3-legged platform for mounting the C-stand.
+* Grip head (gobo head) is used to attached components together.
+* Arm is a rod (tubing) which can be mounted to the C-stand. It typically has a one grip head permanently attached.
+* Baby size of arms, studs, and receivers refers to 5/8 inch diameter which is approx. 16 mm, but in fact it is little less than that and 16 mm tube won't fit with most components.
+
 ## Stand
 
 * 1x Avenger 40-Inch C-Stand with Grip Kit ($200)
