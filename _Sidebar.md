@@ -1,6 +1,6 @@
 Getting started
 1. [[Software installation]]
-2. [[Setup]]
+2. [[Physical setup]]
 3. [[Preparing a simple sand model]]
 4. [[Calibration]]
 5. [[Putting it all together]]
