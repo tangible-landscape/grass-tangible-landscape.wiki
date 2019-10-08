@@ -35,3 +35,9 @@ Some projector have different modes, see what mode is appropriate for you.
 For example some Epson projectors have eco mode which is silent and
 consumes less energy but gives a worse image which might be OK in a
 darker room or if the projector is close enough to the model.
+
+## Fold for transport
+
+Fold what you can for transport, but disassemble only what you need to.
+
+![Complete stand partially disassembled, partially folded](img/parts/folded_by_attached.jpg "Disassembled setup with several pieces still attached and one arm folded")

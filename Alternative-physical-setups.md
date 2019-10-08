@@ -5,6 +5,26 @@ Parts:
 * Kupo Baby 5/8in (16mm) Stud 4.25in long for 3 & 4 Way Clamps
 * Kupo Super Knuckle VESA Monitor Mount Kit
 
+![3-way clamp, stud, and monitor mount on ground](img/setup/monitor_mount.jpg "3-way clamp open with stud mounted and monitor mount separated")
+![3-way clamp mounted on a stand](img/setup/stud_attached.jpg "3-way clamp open with stud mounted on a stand")
+![Back of a monitor as mounted on a stand](img/setup/monitor_mount_in_place.jpg "Monitor mounted on a stand using monitor mount kit and 3-way clamp")
+
+## Large flat model setup with a short-throw projector
+
+Parts:
+* Avenger A2030DKIT Steel 40-Inch Detachable Base C-Stand with Grip Kit
+  * The 40in arm was split into 1/3 and 2/3 pieces with the longer piece not
+    having the grip head and the 1/3 piece with fixed grip head is unused,
+    so any 5/8in (exact) tubing would work.
+* Avenger D200 2.5-Inch Grip Head
+* Kupo Universal Projector Mount
+* Kupo 3 Way Clamp, for 1.0-1.4" (25 to 35mm) Tube
+* Kupo Baby 5/8in (16mm) Stud 4.25in long for 3 & 4 Way Clamps
+* Optoma EH460ST Data Projector ($1000)
+
+![Setup from the back showing projector, scanner, and monitor](img/setup/short_throw_with_mounted_monitor.jpg "Short-throw projector setup with monitor")
+![Grip head attached to stud](img/setup/clamp_with_stud_for_arm.jpg "Arm mounted using detachable grip head attached to a stud on 3-way clamp")
+
 ## Two-stand setup with grips and wall plates
 
 This guide assumes you have these parts:
