@@ -1,4 +1,5 @@
-This page discusses how to setup a common Tangible Landscape system.
+This page discusses how to setup the physical part of a Tangible Landscape
+system, focusing on projector, scanner, and stand.
 Note that although the guide is written in a linear way to be easily
 understandable, you may need to iterate some steps to achieve the
 desired settings.
@@ -18,42 +19,44 @@ This guide assumes you have these parts
 and gives recommendations in case you are looking for a concrete shopping list.
 
 * 1x C-stand riser column (20 inch)
-  * Recommend: Kupo C-stand Riser Column 20in - Black
+  * Recommended: Kupo C-stand Riser Column 20in - Black
   * Easier setup alternative (less compact for transport): Kupo C-stand Riser Column 40in - Black
 * 1x turtle base for C-stand (full one, not mini or compact)
-  * Recommend: Kupo Turtle Base - Black
+  * Recommended: Kupo Turtle Base - Black
 * 1x arm with grip head
   * Cut the arm into 2 pieces approx. in 1/3 of its length to get a longer arm with a grip head and a shorter arm which is just a rod with no grip head.
-  * Recommend: Kupo 40" Extension Grip Arm
+  * Recommended: Kupo 40" Extension Grip Arm
   * No cutting alternative: Kupo 40" Extension Grip Arm and Kupo 20" Extension Grip Arm
 * 1x grip head
-  * Recommend: Kupo 2-1/2in Grip Head with Big Handle
+  * Recommended: Kupo 2-1/2in Grip Head with Big Handle
 * 1x baby wall plate (with pin) as a projector mount
   * You many need to drill an extra hole or holes to match the screw holes on the projector unless you want to strap or glue the projector to the plate.
-  * Recommend: Kupo Baby 3in Wall Plate, Baby 5/8in (16mm) Stud
-  * No drilling alternative: Kupo Universal Projector Mount
+  * Recommended: Kupo Baby 3in Wall Plate, Baby 5/8in (16mm) Stud
+  * No drilling alternative:
+    * Kupo Universal Projector Mount
+    * Kupo 5in Grip Pin - Old Style
 * 1x clamp with baby receiver or grip head to attach arm directly to the stand
-  * Recommend:
+  * Recommended:
     * Kupo 3 Way Clamp, for 1.0-1.4" (25 to 35mm) Tube
     * Kupo Baby 5/8in (16mm) Receiver for 3 & 4 Way Clamps
 * 1x 5/8 inch tubing to 1/4-20 UNC (camera) screw thread adapter
   * Recommended: Kupo 5/8" (16mm) Receiver with 1/4"-20 Thread
 * 1x camera ball head with 1/4 inch screw and screw hole
   * Recommended: SIOTI Tripod Mini Ball Head Tripod Mount Head-Metal Ballhead 360° Pan 90° Tilt Tripod Mount with 1/4" Screw
-* 3x screw (and possibly washer) to attach the projector to the wall plate
+* 3x 1/4"-20 screw (and possibly washer) to attach the projector to the wall plate
 * 1x projector
-  * Recommend: Epson PowerLite 1795F
+  * Recommended: Epson PowerLite 1795F
 * 1x long HDMI cable (or other display cable) for the projector
 * 1x power extension cord for the projector
 * 1x sensor
-  * Currently, only one Xbox One Kinect (aka Kinect 2) is supported out-of-the-box.
+  * Currently, only Xbox One Kinect (aka Kinect 2) is supported out-of-the-box.
   * Microsoft Xbox One Kinect
     * Note: Microsoft no longer produces these, but there is still plenty on the market.
     * Requires adapter to be connected using USB.
   * Kinect Adapter for Xbox One S, Xbox One X, and Windows 10 PC
     * Note: There are various manufactures of this component besides Microsoft.
 * 1x gaming laptop or other computer with gaming graphics card
-  * Recommend: System76 Oryx Pro
+  * Recommended: System76 Oryx Pro
 * 1x wireless mouse
 
 Assembly tools:
