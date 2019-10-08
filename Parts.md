@@ -26,7 +26,8 @@ and arm with a grip head.
 
 Example:
 * Avenger 40-Inch C-Stand with Grip Kit ($200)
-* Kupo Compact Turtle Base ($80)
+* 20in Master C-Stand with Turtle Base Kit (Stand 2.5in Grip Head & 20in Grip Arm with Hex Stud) - Black ($200)
+* Flashpoint 10' C (Century) Light Stand on Turtle Base Kit w/40 Grip Arm & 2 GOBO Heads and Baby Pin - Chrome ($120)
 
 A compact turtle base is potentially good for traveling because the base if
 often hard to pack with the rest of the long but relatively thin stand.
