@@ -39,9 +39,11 @@ Terrain models can be digitally fabricated with Computer Numerical Controlled (C
 
 ### Vacuum forming molds from CNC routed models
 
-Vacuum forming | Casting | Vacuum formed mold and cast polymeric sand
-:-------------------------:|:-------------------------:
-<img src="img/models/vacuum_forming_s.jpg" height="200" alt="vacuum forming"> | <img src="img/models/vacuum_formed_casting_s.jpg" height="200" alt="casting polymeric sand with vacuum formed mold"> | <img src="img/models/vacuum_formed_mold_s.jpg" height="200" alt="cast polymeric sand">
+<img src="img/models/vacuum_forming_s.jpg" height="150" alt="vacuum forming">
+<img src="img/models/vacuum_formed_casting_s.jpg" height="150" alt="casting polymeric sand with vacuum formed mold">
+<img src="img/models/vacuum_formed_mold_s.jpg" height="150" alt="cast polymeric sand">
+
+a) Vacuum forming, b) casting, and b) vacuum formed mold and cast polymeric sand
 
 ### How to prepare the models
 1. If sand is compressed, fluff it up before filling model.
@@ -58,6 +60,7 @@ Vacuum forming | Casting | Vacuum formed mold and cast polymeric sand
 
 3D printed models can also be used to cast polymer enrich sand. 
 
-3D printed mold | Casting polymeric sand with the mold | Cast polymeric sand
-<img src="img/models/3d_print_1_s.jpg" height="200" alt="3d printed mold"> | <img src="img/models/3d_print_2_s.jpg" height="200" alt="casting polymeric sand with 3d printed mold"> | <img src="img/models/3d_print_3_s.jpg" height="200" alt="cast polymeric sand">
-
+<img src="img/models/3d_print_1_s.jpg" height="150" alt="3d printed mold">
+<img src="img/models/3d_print_2_s.jpg" height="150" alt="casting polymeric sand with 3d printed mold">
+<img src="img/models/3d_print_3_s.jpg" height="150" alt="cast polymeric sand">
+a) 3D printed mold, b) casting polymeric sand with the mold, c) and cast polymeric sand
