@@ -59,6 +59,5 @@ Vacuum forming | Casting | Vacuum formed mold and cast polymeric sand
 3D printed models can also be used to cast polymer enrich sand. 
 
 3D printed mold | Casting polymeric sand with the mold | Cast polymeric sand
-:-------------------------:|:-------------------------:
 <img src="img/models/3d_print_1_s.jpg" height="200" alt="3d printed mold"> | <img src="img/models/3d_print_2_s.jpg" height="200" alt="casting polymeric sand with 3d printed mold"> | <img src="img/models/3d_print_3_s.jpg" height="200" alt="cast polymeric sand">
 
