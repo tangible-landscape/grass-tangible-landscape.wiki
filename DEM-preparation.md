@@ -2,7 +2,7 @@
 Tangible Landscape typically runs with defined DEM (in scanning tab) which is used to georeference the scanned data, so that we can overlay other data (e.g., orthophotos) on the model.
 
 #### DEM
-Depending on the format of the available DEM, we import it into GRASS. The DEM is expected to be in _raster_ format commonly used in GIS applications (for example GeoTIFF) and its _spatial reference system_ (SRS) should be defined.
+Depending on the format of the available DEM, we import it into GRASS. The DEM is expected to be in _raster_ format commonly used in GIS applications (for example GeoTIFF) and its _spatial reference system_ (SRS) should be defined. To find DEMs see [elevation data sources](https://github.com/tangible-landscape/grass-tangible-landscape/wiki/Data-sources#elevation-data).
 
 Using Location Wizard create a new Location based on the georeferenced raster (or XY in case the SRS is missing). You can import the raster automatically during creating the Location, or later using `r.import` module (File -> Import raster data).
 
@@ -30,4 +30,4 @@ This is not recommended, since the system was not developed for this, but it's p
 1. Set this named region into _Reference region_ (see [[Tangible Landscape plugin: scanning parameters]]).
 1. Then the scan raster will have horizontal coordinates between 0 - 350, however the values of the raster depend on the scale.
 
-1. Don't forget that for computing contours for example, check first the vertical range (`r.info map=scan`) and set the contour interval appropriately.
+1. Don't forget that for computing contours, for example, first check the vertical range (`r.info map=scan`) and set the contour interval appropriately.
