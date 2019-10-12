@@ -43,7 +43,7 @@ Terrain models can be digitally fabricated with Computer Numerical Controlled (C
 <img src="img/models/vacuum_formed_casting_s.jpg" height="150" alt="casting polymeric sand with vacuum formed mold">
 <img src="img/models/vacuum_formed_mold_s.jpg" height="150" alt="cast polymeric sand">
 
-a) Vacuum forming, b) casting, and b) vacuum formed mold and cast polymeric sand
+a) Vacuum forming, b) casting, and c) vacuum formed mold and cast polymeric sand
 
 ### How to prepare the models
 1. If sand is compressed, fluff it up before filling model.
