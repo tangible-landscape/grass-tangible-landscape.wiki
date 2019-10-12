@@ -1,8 +1,8 @@
 ## Sample Data
 * NCSU GeoForAll Lab data: https://geospatial.ncsu.edu/osgeorel/data.html
-* Data for the book [**Tangible Modeling with Open Source GIS**](dx.doi.org/10.1007/978-3-319-25775-4): http://fatra.cnr.ncsu.edu/tangible_landscape/
 * LSU Landscape data: http://baharmon.github.io/data
 * GRASS GIS sample data: https://grass.osgeo.org/download/sample-data/
+* Data for the book [**Tangible Modeling with Open Source GIS**](dx.doi.org/10.1007/978-3-319-25775-4): http://fatra.cnr.ncsu.edu/tangible_landscape/
 
 ## Global data
 * [USGS EarthExplorer](https://earthexplorer.usgs.gov/)
