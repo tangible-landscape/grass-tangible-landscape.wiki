@@ -1,4 +1,4 @@
-## Sample Data
+## Sample data
 * NCSU GeoForAll Lab data: https://geospatial.ncsu.edu/osgeorel/data.html
 * LSU Landscape data: http://baharmon.github.io/data
 * GRASS GIS sample data: https://grass.osgeo.org/download/sample-data/
