@@ -32,6 +32,17 @@ def run_difference(real_elev, scanned_elev, env, **kwargs):
 
 ## Sand casting with CNC routed molds 
 
+### CNC routing models
+Terrain models can be digitally fabricated with Computer Numerical Controlled (CNC) routers. See this [CNC routing tutorial](https://github.com/baharmon/geospatial-modeling-course/blob/master/topics/digital-fabrication.md) for detailed instructions. Also refer to Chapter 3 [Building Physical 3D Models](https://www.researchgate.net/publication/325084540_Building_Physical_3D_Models) in the book Tangible Modeling with Open Source GIS.
+
+
+
+### Vacuum forming molds from CNC routed models
+
+Vacuum forming | Casting | Vacuum formed mold and cast polymeric sand
+:-------------------------:|:-------------------------:
+<img src="img/models/vacuum_forming_s.jpg" height="200" alt="vacuum forming"> | <img src="img/models/vacuum_formed_casting_s.jpg" height="200" alt="casting polymeric sand with vacuum formed mold"> | <img src="img/models/vacuum_formed_mold_s.jpg" height="200" alt="cast polymeric sand">
+
 ### How to prepare the models
 1. If sand is compressed, fluff it up before filling model.
 2. Start filling the first layer of kinetic sand, paying close attention to the corners and sides.
@@ -43,15 +54,11 @@ def run_difference(real_elev, scanned_elev, env, **kwargs):
 
 ![Model casting](img/models/model_casting.png "model casting")
 
-## CNC routed models
-
-* ...
-
-## 3D printed models
-
-* ...
-
-
 ## 3D printed molds for sand casting
 
-* ...
+3D printed models can also be used to cast polymer enrich sand. 
+
+3D printed mold | Casting polymeric sand with the mold | Cast polymeric sand
+:-------------------------:|:-------------------------:
+<img src="img/models/3d_print_1_s.jpg" height="200" alt="3d printed mold"> | <img src="img/models/3d_print_2_s.jpg" height="200" alt="casting polymeric sand with 3d printed mold"> | <img src="img/models/3d_print_3_s.jpg" height="200" alt="cast polymeric sand">
+
