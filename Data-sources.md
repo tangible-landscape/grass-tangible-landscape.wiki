@@ -1,32 +1,56 @@
 ## Sample Data
 * NCSU GeoForAll Lab data: https://geospatial.ncsu.edu/osgeorel/data.html
 * Data for the book [**Tangible Modeling with Open Source GIS**](dx.doi.org/10.1007/978-3-319-25775-4): http://fatra.cnr.ncsu.edu/tangible_landscape/
+* LSU Landscape data: http://baharmon.github.io/data
 * GRASS GIS sample data: https://grass.osgeo.org/download/sample-data/
 
 ## Global data
-* [USGS Earth Explorer](http://earthexplorer.usgs.gov/)
-* [GRASS GIS community list of global datasets](http://grasswiki.osgeo.org/wiki/Global_datasets)
+* [USGS EarthExplorer](https://earthexplorer.usgs.gov/)
+* [USGS Landcover Institute](https://landcover.usgs.gov/globallandcover.php)
+* [ESA Climate Change Initiative Open Data Portal](http://cci.esa.int/data)
+* [Global Landcover Facility](http://glcf.umd.edu/data/)
+* [CGIAR-CSI](http://www.cgiar-csi.org/data)
+* [Global Map](https://globalmaps.github.io/)
+* [Natural Earth](https://www.naturalearthdata.com/)
+* [GRASS-Wiki List of Global Datasets](https://grasswiki.osgeo.org/wiki/Global_datasets)
+* [Open Street Map Extracts from Geofabrik](http://download.geofabrik.de/)
+* [Open Street Map Extracts from Open Map Tiles](https://openmaptiles.com/downloads/planet/)
 
-## Lidar data
-* [Open Topography](http://www.opentopography.org/)
-* [United States Interagency Elevation Inventory](http://coast.noaa.gov/inventory/)
+## Elevation data
+* [National Map Viewer](http://nationalmap.gov/viewer.html)
+* [US Interagency Elevation Inventory](https://coast.noaa.gov/inventory/)
 * [Digital Coast](http://coast.noaa.gov/dataviewer/)
+* [Open Topography](http://www.opentopography.org/)
+* [ALOS Global Digital Surface Model](http://www.eorc.jaxa.jp/ALOS/en/aw3d30/index.htm)
+* [EU-DEM](http://land.copernicus.eu/pan-european/satellite-derived-products/eu-dem)
+* [UK Open Data Lidar](https://data.gov.uk/dataset/977a4ca4-1759-4f26-baa7-b566bd7ca7bf/lidar-point-cloud)
 
-## US digital elevation models
-* [National Elevation Dataset on the National Map Viewer](http://viewer.nationalmap.gov/viewer/)
-
-## US NAIP orthoimagery
+## Web mapping services (WMS)
 * [USGS NAIP Orthoimagery web mapping service](https://services.nationalmap.gov/arcgis/services/USGSNAIPPlus/MapServer/WMSServer)
+* [r.in.usgs](https://grass.osgeo.org/grass74/manuals/addons/r.in.usgs.html)
 
 ```
 r.in.wms url=https://services.nationalmap.gov/arcgis/services/USGSNAIPPlus/MapServer/WMSServer output=orthophoto layers=0
 ```
 
-## US soil surveys
-* [USDA Web Soil Survey](http://websoilsurvey.sc.egov.usda.gov)
+## Soil data
+* [USDA Soil Survey](https://websoilsurvey.nrcs.usda.gov/app/WebSoilSurvey.aspx)
+* [European Soil Data Centre Datasets](https://esdac.jrc.ec.europa.eu/resource-type/datasets)
 
-## US fire modeling data
-* [LANDFIRE](http://www.landfire.gov/)
+## Ecological data
+* [USGS GAP Analysis Program](https://gapanalysis.usgs.gov/data/)
+* [Landfire](https://www.landfire.gov/)
+* [Bison Biodiversity Data](https://bison.usgs.gov/)
+* [NEON](http://data.neonscience.org/home)
+* [Protected Planet](https://www.protectedplanet.net/)
+* [IUCN Red List](https://www.iucnredlist.org/)
+* [Anthromes](http://ecotope.org/anthromes/v2/data/)
+* [WWF Conservation Science Datasets](https://www.worldwildlife.org/pages/conservation-science-data-and-tools)
+
+## European data
+* [Copernicus Pan-European Data](http://land.copernicus.eu/pan-european)
+* [European Environment Agency](https://www.eea.europa.eu/data-and-maps)
+* [UK Open Data](https://data.gov.uk/)
 
 ## North Carolina data
 * [North Carolina Spatial Data Download](https://rmp.nc.gov/sdd/)
