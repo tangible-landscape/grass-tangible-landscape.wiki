@@ -63,4 +63,5 @@ a) Vacuum forming, b) casting, and b) vacuum formed mold and cast polymeric sand
 <img src="img/models/3d_print_1_s.jpg" height="150" alt="3d printed mold">
 <img src="img/models/3d_print_2_s.jpg" height="150" alt="casting polymeric sand with 3d printed mold">
 <img src="img/models/3d_print_3_s.jpg" height="150" alt="cast polymeric sand">
+
 a) 3D printed mold, b) casting polymeric sand with the mold, c) and cast polymeric sand
