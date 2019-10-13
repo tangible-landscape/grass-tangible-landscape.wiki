@@ -33,7 +33,7 @@ def run_difference(real_elev, scanned_elev, env, **kwargs):
 ## Sand casting with CNC routed molds 
 
 ### CNC routing models
-Terrain models can be digitally fabricated with Computer Numerical Controlled (CNC) routers. See this [CNC routing tutorial](https://github.com/baharmon/geospatial-modeling-course/blob/master/topics/digital-fabrication.md) for detailed instructions. Also refer to Chapter 3 [Building Physical 3D Models](https://www.researchgate.net/publication/325084540_Building_Physical_3D_Models) in the book Tangible Modeling with Open Source GIS. Machinable media include polystyrene foams, urethane foams, and medium density fiberboard (MDF).
+Terrain models can be digitally fabricated with Computer Numerical Controlled (CNC) routers. See this [CNC routing tutorial](https://github.com/baharmon/geospatial-modeling-course/blob/master/topics/digital-fabrication.md) for detailed instructions. Also refer to Chapter 3 [Building Physical 3D Models](https://www.researchgate.net/publication/325084540_Building_Physical_3D_Models) in the book Tangible Modeling with Open Source GIS. Machinable media include polystyrene foams, urethane foams, and medium density fiberboard (MDF). US suppliers for machinable media include Signfoam, Freeman Supply, and Richlite.
 
 <img src="img/models/parallel_finish_cut_025inch_s.jpg" height="250" alt="cnc parallel finish cut 1/4 inch bit">
 <img src="img/models/parallel_finish_cut_0125inch_s.jpg" height="250" alt="cnc parallel finish cut 1/8 inch bit">
