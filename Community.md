@@ -27,12 +27,12 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [NCSU Libraries Coffee and Viz](#ncsu-libraries-coffee-and-viz)
     2. [Bald Head Island Conservancy](#bald-head-island-conservancy)
     3. [NCSU Geospatial Modeling and Analysis Course](#ncsu-geospatial-modeling-and-analysis-course)
+    4. [NCSU Geospatial Applications for Problem Solving (GAPS)](#ncsu-gaps-geospatial-applications-for-problem-solving)
 1. [**National Geospatial Intelligence Agency**](#national-geospatial-intelligence-agency)
 1. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
 1. [**Palacký University Olomouc**](#palacký-university-olomouc)
 1. [**Norwegian Water Resources and Energy Directorate**](#norwegian-water-resources-and-energy-directorate)
-    1. [Alta Dam Exposition](#alta-dam-exposition)
 1. [**Macroscopia**](#macroscopia)
 1. [**Centro Regional de Geomática**](#centro-regional-de-geomática)
 1. [**UGA Center for Geospatial Research**](#uga-center-for-geospatial-research)
@@ -89,6 +89,30 @@ Raspberry Pi Setup        |  Coastal Game
 * **Project website:** [geospatial-modeling-course](http://ncsu-geoforall-lab.github.io/geospatial-modeling-course/)
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
+
+### NCSU GAPS Geospatial Applications for Problem Solving 
+
+* **Location:** Wade Edwards Learning Lab, Raleigh, NC, USA
+* **Date:** 2017-2020
+* **Application:** Using Tangible Landscape to teach geospatial concepts to high-school kids
+* **Project website:** [GAPS](https://gaps.cnr.ncsu.edu/)
+* **Latitude and longitude:** 35.78983, -78.65097
+
+![GAPS](img/community/gaps.jpg "GAPS")
+
+---
+
+## Department of Geography, Masaryk University
+
+* **Institution:** Masaryk University
+* **Department:** Department of Geography
+* **Location:** TL located at Red Hat Open Source lab, Brno, Czech Republic
+* **Team:** Pavel Pospíšil
+* **Application:** [Reasearch on topography teaching](https://is.muni.cz/th/vq1u4/DP_text.pdf)
+* **Date:** 2019
+* **Latitude and longitude:** 49.2302, 16.5788
+
+![TL setup in Brno](img/community/brno.jpg "TL setup in Brno")
 
 ---
 
