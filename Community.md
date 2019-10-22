@@ -27,7 +27,8 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [NCSU Libraries Coffee and Viz](#ncsu-libraries-coffee-and-viz)
     2. [Bald Head Island Conservancy](#bald-head-island-conservancy)
     3. [NCSU Geospatial Modeling and Analysis Course](#ncsu-geospatial-modeling-and-analysis-course)
-    4. [NCSU Geospatial Applications for Problem Solving (GAPS)](#ncsu-gaps-geospatial-applications-for-problem-solving)
+1. [NCSU Geospatial Applications for Problem Solving (GAPS)](#ncsu-gaps-geospatial-applications-for-problem-solving)
+1. [**Department of Geography, Masaryk University**](#department-of-geography-masaryk-university)
 1. [**National Geospatial Intelligence Agency**](#national-geospatial-intelligence-agency)
 1. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
     1. [St Johns Tangible Landscape](#st-johns-tangible-landscape)
@@ -90,7 +91,9 @@ Raspberry Pi Setup        |  Coastal Game
 
 ![Two different shortest paths](img/community/ncsu_costs.jpg "Two different shortest paths depending on influence of slope on the cost")
 
-### NCSU GAPS Geospatial Applications for Problem Solving 
+---
+
+## NCSU GAPS Geospatial Applications for Problem Solving 
 
 * **Location:** Wade Edwards Learning Lab, Raleigh, NC, USA
 * **Date:** 2017-2020
@@ -107,7 +110,7 @@ Raspberry Pi Setup        |  Coastal Game
 * **Institution:** Masaryk University
 * **Department:** Department of Geography
 * **Location:** TL located at Red Hat Open Source lab, Brno, Czech Republic
-* **Team:** Pavel Pospíšil
+* **Team:** Pavel Pospíšil,  Petr Kubíček
 * **Application:** [Reasearch on topography teaching](https://is.muni.cz/th/vq1u4/DP_text.pdf)
 * **Date:** 2019
 * **Latitude and longitude:** 49.2302, 16.5788
