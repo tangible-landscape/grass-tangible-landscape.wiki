@@ -152,6 +152,9 @@ Raspberry Pi Setup        |  Coastal Game
 
 ### Alta Dam Exposition at Norges Energidager (Energy days), 2018
 ![Alta Dam Model](img/community/nve_tl_alta_3.jpg)
+
+### Oslo kulturnatt 2019
+![poster kulturnatt 2019](img/community/poster_k_natt_2019.jpeg)
 ---
 
 ## Macroscopia
