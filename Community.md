@@ -27,7 +27,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [NCSU Libraries Coffee and Viz](#ncsu-libraries-coffee-and-viz)
     2. [Bald Head Island Conservancy](#bald-head-island-conservancy)
     3. [NCSU Geospatial Modeling and Analysis Course](#ncsu-geospatial-modeling-and-analysis-course)
-1. [NCSU Geospatial Applications for Problem Solving (GAPS)](#ncsu-gaps-geospatial-applications-for-problem-solving)
+1. [**NCSU Geospatial Applications for Problem Solving (GAPS)**](#ncsu-gaps-geospatial-applications-for-problem-solving)
 1. [**Department of Geography, Masaryk University**](#department-of-geography-masaryk-university)
 1. [**National Geospatial Intelligence Agency**](#national-geospatial-intelligence-agency)
 1. [**St Johns College Geography Department with Kartoza**](#st-johns-college-geography-department-with-kartoza)
