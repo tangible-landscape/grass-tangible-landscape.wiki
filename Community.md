@@ -44,6 +44,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
 1. [**LSU Open Source Geospatial Laboratory**](#lsu-open-source-geospatial-laboratory)
     1. [Serious Games for Jean Lafitte](#serious-games-for-jean-lafitte)
 1. [**USDA-ARS Pasture Systems and Watershed Management Research Unit**](#usda-ars-pasture-systems-and-watershed-management-research-unit)
+1. [**Wuhan Tangible GIS Lab**](#wuhan-tangible-gis-lab)
 
 ---
 
@@ -302,5 +303,12 @@ Levee Building | Flood Simulation
 * **Latitude and longitude:** 40.8033, -77.8619
 
 ---
+## Wuhan Tangible GIS Lab
+* **Institution:** Wuhan Center of China Geological Survey
+* **Department:** Hydrogeology and Environmental Geology
+* **Team:** Wang Jietao
+* **Date:** January, 2020
+* **Latitude and longitude:** 30.458577, 114.421366
 
+---
 More to come...
