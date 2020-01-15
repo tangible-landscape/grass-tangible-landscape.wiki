@@ -310,5 +310,7 @@ Levee Building | Flood Simulation
 * **Date:** January, 2020
 * **Latitude and longitude:** 30.458577, 114.421366
 
+![Basic setup](img/community/wuhan_cgs.jpg "Basic setup with sandbox")
+
 ---
 More to come...
