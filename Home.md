@@ -6,6 +6,8 @@
 4. [[Calibration]]
 5. [[Putting it all together]]
 
+To ask questions, [open an issue](https://github.com/tangible-landscape/grass-tangible-landscape/issues/new) in this repository. You can add a label *question*.
+
 # Tangible Landscape plugin manual
 * [[Tangible Landscape plugin: Scanning]]
 * [[Tangible Landscape plugin: Output]]
