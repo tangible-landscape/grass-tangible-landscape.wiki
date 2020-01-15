@@ -1,5 +1,5 @@
 ## Various DEM reconstruction issues
-Use binning rather than interpolation to debug scanning problems.\
+Use binning rather than interpolation to debug scanning problems.
 
 ### No data in low lying areas of the model
 ![no data in the low lying areas of the model](img/troubleshooting/bottomnulls.png "No data in the low lying areas of the model")
