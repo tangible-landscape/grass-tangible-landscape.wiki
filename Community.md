@@ -5,13 +5,14 @@ If you have built your own Tangible Landscape system please add it here.
 Edit the wiki to add details about your team and projects
 using Tangible Landscape.
 
-Please repost your team listing as an
-[issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues)
+Please repost your team listing as a
+[new issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues)
 on the Tangible Landscape website repository
 so that you can be added to the
-[map](http://tangible-landscape.github.io/map.html "Map of Tangible Landscape groups").
-Here's an example
-[issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues/1).
+[map](http://tangible-landscape.github.io/map.html "Map of Tangible Landscape groups")
+(or create a pull request instead of an issue).
+Here's
+[an example issue](https://github.com/tangible-landscape/tangible-landscape.github.io/issues/1).
 
 Also please download, adapt, print, and use the Tangible Landscape
 [media](https://github.com/tangible-landscape/tangible-landscape-media)
