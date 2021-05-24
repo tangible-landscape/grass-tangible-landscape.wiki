@@ -10,6 +10,6 @@ So for example for height 0.7 m above the model, the resolution is 1.7 mm. In Ta
 
  Given the size of our model _s_, we can compute the ideal height _h_ above the model to achieve best resolution (utilizing the full resolution):
 
-   h = max(0.5, s / (2 * tan (35*pi/180)))
+    h = max(0.5, s / (2 * tan (35*pi/180)))
 
 where the 0.5 is distance in meters, which is the minimum for scanning.
