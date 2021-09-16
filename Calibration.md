@@ -17,7 +17,7 @@ should be available from libfreenect2/build/bin/Protonect, so for example run fr
 
 
 ## Software calibration
-1. Before the first calibration phase, it is important to keep the sensor running for approximately 5 minutes to warm it up, because during this time the measurement is not stable. Todo that press the main Start button in Tangible Landscape plugin and wait. Then stop scanning (using Stop button) and start the calibration. Calibration itself launches the scanning, so scanning must be off before that.
+1. Before the first calibration phase, it is important to keep the sensor running for approximately 5 minutes to warm it up, because during this time the measurement is not stable. To do that press the main Start button in Tangible Landscape plugin and wait. Then stop scanning (using Stop button) and start the calibration. Calibration itself launches the scanning, so scanning must be off before that.
 
 2. There are 2 calibration phases. The __first phase__ of calibration procedure estimates the distance between the scanner and the table, and estimates how the scanner is tilted (the scanner axis should be completely perpendicular to the table, but often isn't). *It is important to remove things including the model from the table before calibration.* Then press _Calibration 1_ and wait couple seconds. Then, the Tangible Landscape plugin's _Trim vertically_, _B_ field should be automatically adjusted and rotation matrix describing the tilting correction is saved into user settings.
 
