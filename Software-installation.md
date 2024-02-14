@@ -10,13 +10,13 @@ Main dependencies include:
  * Tangible Landscape plugin requires Python package [watchdog](https://pypi.python.org/pypi/watchdog), optionally [matplotlib](https://matplotlib.org/)
  * r.in.kinect requires [libfreenect2](https://github.com/OpenKinect/libfreenect2), [Point Cloud Library](http://pointclouds.org/), [OpenCV](https://opencv.org/)
 
-We provide installation script for __Ubuntu 18.04__. If you need to install Tangible Landscape
+We provide installation script for __Ubuntu 20.04__. If you need to install Tangible Landscape
 for other versions of Ubuntu (or Linux distributions), please adjust the install script accordingly.
 We don't provide installation instructions for other platforms, but we welcome contributions.
 
 
 ## Installation using install script:
-This option is available only for Ubuntu 18.04, for other distributions please modify the script accordingly.
+This option is available only for Ubuntu 20.04, for other distributions please modify the script accordingly.
 
 
 1. Open a terminal and create a folder where all the dependencies will be compiled:
@@ -26,7 +26,7 @@ This option is available only for Ubuntu 18.04, for other distributions please m
 
 2. Download [install script](https://raw.githubusercontent.com/tangible-landscape/tangible-landscape-install/master/install_Ubuntu-18.04.sh) to that folder (check [this repo for other Ubuntu versions](https://github.com/tangible-landscape/tangible-landscape-install)) and run it:
 
-       sh install_Ubuntu-18.04.sh
+       sh install_Ubuntu-20.04.sh
 
     It will ask you for administrator password. You need to be online to download all dependencies. After finishing the process, log out and log in (otherwise Kinect won't work).
 
