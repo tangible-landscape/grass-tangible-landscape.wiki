@@ -46,6 +46,7 @@ The logo and system logo make great [stickers](https://www.stickermule.com/)!
     1. [Serious Games for Jean Lafitte](#serious-games-for-jean-lafitte)
 1. [**USDA-ARS Pasture Systems and Watershed Management Research Unit**](#usda-ars-pasture-systems-and-watershed-management-research-unit)
 1. [**Wuhan Tangible GIS Lab**](#wuhan-tangible-gis-lab)
+1. [**NUST Institute of Geographical Information Systems, Visual Analytics Lab**](#Institute-of-Geographical-Information-Systems-GeoVisual-Analytics-Lab-NUST)
 
 ---
 
@@ -313,7 +314,7 @@ Levee Building | Flood Simulation
 
 ![Basic setup](img/community/wuhan_cgs.jpg "Basic setup with sandbox")
 
-## Institute of Geographical Information Systems, NUST 
+## Institute of Geographical Information Systems GeoVisual Analytics Lab NUST 
 * **Institution:** National University of Sciences & Technology, Islamabad Pakistan
 * **Department:** Institute of Geographical Information Systems 
 * **Team:** Salman Atif
