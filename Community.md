@@ -313,5 +313,12 @@ Levee Building | Flood Simulation
 
 ![Basic setup](img/community/wuhan_cgs.jpg "Basic setup with sandbox")
 
+## Institute of Geographical Information Systems, NUST 
+* **Institution:** National University of Sciences & Technology, Islamabad Pakistan
+* **Department:** Institute of Geographical Information Systems 
+* **Team:** Salman Atif
+* **Date:** May, 2024
+* **Latitude and longitude:** 33.6449° N, 72.9883° E
+
 ---
 More to come...
