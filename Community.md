@@ -205,7 +205,7 @@ Raspberry Pi Setup        |  Coastal Game
 * **Department:** Facultad de Ciencia y Tecnología
 * **Team:** Fernando Tentor, Walter Sione, Pablo Aceñolaza, Pamela Zamboni, Francisco Maldonado, Francisco Viva Mayer, Estela Rodriguez, Ricardo Castro Diaz, and Fernando Bourdignon
 * **Date:** August 31, 2017
-* **Website**: https://ceregeo.org/
+* **Website**: https://ide-fcyt.github.io/IDE-FCyT/pages/modelos_paisaje/
 * **Latitude and longitude:** -32.062280, -60.643923
 
 ---
